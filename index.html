@@ -342,6 +342,36 @@ font:650 16px Archivo,sans-serif;padding:8px 12px;border-radius:10px;line-height
 .nbtask{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px;padding:10px 12px;border-radius:12px;border:1px dashed var(--line)}
 .nbtask p{margin:0;flex:1;min-width:200px;font-size:15px}
 .nbtask.win{border-style:solid;border-color:#1F9D74;background:color-mix(in srgb,#1F9D74 10%,var(--card))}
+.rxw{margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+.rxw h3{margin:0;font:750 clamp(20px,2.6vw,24px)/1.2 Archivo,sans-serif}.rxw>p{margin:4px 0 10px;color:var(--mut);font-size:14.5px}
+.rxc{display:flex;flex-wrap:wrap;gap:6px}.rxc.off{opacity:.45;pointer-events:none}
+.rxk{--bc:#888;display:flex;flex-direction:column;align-items:flex-start;gap:1px;padding:7px 11px 6px;border-radius:11px;border:1.5px solid color-mix(in srgb,var(--bc) 45%,var(--line));background:color-mix(in srgb,var(--bc) 11%,var(--card));color:color-mix(in srgb,var(--bc) 70%,var(--ink));cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;transition:transform .15s,background .2s,opacity .2s}
+.rxk b{font:750 17px/1.1 Archivo,sans-serif}.rxk small{font-size:11px;font-weight:600;opacity:.8}.rxk:hover{background:color-mix(in srgb,var(--bc) 20%,var(--card));transform:translateY(-1px)}.rxk.ph{opacity:.3}
+.rxghost{position:fixed;left:0;top:0;z-index:1000;pointer-events:none;margin:0;box-shadow:0 14px 30px -8px rgba(0,0,0,.35)}
+.rxst{position:relative;margin-top:10px}
+#rxcv{width:100%;height:auto;display:block;border-radius:16px;background:radial-gradient(120% 90% at 50% 40%,var(--card),var(--soft));border:1.5px solid var(--line);transition:border-color .2s,box-shadow .2s}
+#rxcv.over{border-color:var(--coral);box-shadow:0 0 0 4px color-mix(in srgb,var(--coral) 18%,transparent)}
+.rxre{position:absolute;left:10px;bottom:10px;font-size:13px;padding:5px 10px;opacity:0;pointer-events:none;transition:opacity .3s}.rxre.show{opacity:1;pointer-events:auto}
+.skw{margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}.skw h3{margin:0;font:750 clamp(20px,2.6vw,24px)/1.2 Archivo,sans-serif}.skw>p{margin:4px 0 10px;color:var(--mut);font-size:14.5px}
+.skg{display:grid;grid-template-columns:repeat(auto-fill,minmax(225px,1fr));gap:10px}
+.sk{--bc:#888;display:flex;flex-direction:column;gap:6px;padding:11px 12px 10px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);transition:border-color .25s,box-shadow .25s}
+.sk.on{border-color:var(--bc);box-shadow:inset 4px 0 0 var(--bc);background:color-mix(in srgb,var(--bc) 5%,var(--card))}
+.skh{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}.skh b{font:750 16px Archivo,sans-serif}
+.skh span{font:700 12.5px var(--font-mono);padding:2px 7px;border-radius:7px;color:color-mix(in srgb,var(--bc) 78%,var(--ink));background:color-mix(in srgb,var(--bc) 13%,var(--card));border:1px solid color-mix(in srgb,var(--bc) 40%,var(--line));white-space:nowrap}
+.skf{font:600 13.5px var(--font-mono);color:var(--mut)}
+.ske{display:flex;flex-direction:column;align-items:flex-start;gap:1px;text-align:left;width:100%;padding:7px 9px;border-radius:10px;background:var(--soft)}
+.ske small{font-size:11.5px;color:var(--mut);font-weight:600}.ske span{font:600 14.5px/1.35 var(--font-mono);overflow-wrap:anywhere}.ske i{font-style:normal;font-weight:800}.ske.demo span{font:700 14.5px Archivo,sans-serif;color:var(--bc)}
+@media(max-width:600px){.skg{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:80%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;-webkit-overflow-scrolling:touch}.sk{scroll-snap-align:start}}
+.sk p{margin:auto 0 0;font-size:13px;line-height:1.4;color:var(--mut)}
+.rxre{position:static;display:block;margin:8px 0 0 auto;font-size:13px;padding:5px 10px;opacity:0;pointer-events:none;transition:opacity .3s}.rxre.show{opacity:1;pointer-events:auto}
+.rxi{margin-top:10px;opacity:0;transform:translateY(6px);transition:opacity .4s,transform .4s}.rxi.show{opacity:1;transform:none}
+.rxh0{margin:0;color:var(--mut);font-size:14.5px}
+.rxb{--bc:#888;display:inline-block;padding:4px 10px;border-radius:8px;font:700 13px Archivo,sans-serif;background:color-mix(in srgb,var(--bc) 14%,var(--card));border:1.5px solid color-mix(in srgb,var(--bc) 50%,var(--line));color:color-mix(in srgb,var(--bc) 75%,var(--ink))}
+.rxeq{font-family:var(--font-mono);font-size:clamp(14px,1.8vw,16.5px);padding:9px 12px;background:var(--soft);border-radius:12px;margin-top:8px;overflow-wrap:anywhere;line-height:1.55}
+.rxnm{font:750 clamp(20px,3vw,26px)/1.2 Archivo,sans-serif;margin:10px 0 2px;overflow-wrap:anywhere}.rxnm small{display:block;font:500 14px Archivo,sans-serif;color:var(--mut);margin-top:2px}
+.rxl{display:grid;gap:8px;margin-top:10px}.rxl p{margin:0;font-size:15px;line-height:1.5}.rxl span{display:block;font-size:12px;font-weight:700;letter-spacing:.02em;color:var(--mut);margin-bottom:1px}
+@media(min-width:761px){.rxl{grid-template-columns:1fr 1fr;gap:10px 22px}}
+.rxbt{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
 @media (prefers-reduced-motion:reduce){.brk,#nsvg .bld{transition:none;animation:none;opacity:1}}
 </style>
 <h2 class="sr-only">Namens-Baukasten: Namensbausteine zusammensetzen und sehen, welcher Teil des Namens welchen Teil der Strukturformel beschreibt.</h2>
@@ -355,6 +385,9 @@ font:650 16px Archivo,sans-serif;padding:8px 12px;border-radius:10px;line-height
 <div class="nbfx"><div><p id="slab" style="font-size:13px;color:var(--mut);margin:0 0 4px">Strukturformel</p><div class="nsvw"><svg id="nsvg" role="img" aria-label="Strukturformel"></svg></div>
 <p style="font-size:13px;color:var(--mut);margin:10px 0 0">Halbstrukturformel</p><div class="nbhalf" id="half"></div></div>
 <div><p id="llab" style="font-size:13px;color:var(--mut);margin:0 0 6px">Welcher Baustein macht was</p><div class="nbleg" id="leg"></div></div></div>
+<div class="skw"><h3>Stoffklassen</h3><p>Typische Vertreter jeder Stoffklasse mit Halbstrukturformel. Die typische Gruppe ist farbig. Antippen lädt den Stoff in den Baukasten.</p><div class="skg" id="skg"></div></div>
+<div class="rxw"><h3>Reagieren lassen</h3><p>Gib einen anderen Stoff dazu und schau, was mit deinem gebauten Molekül passiert. Antippen oder aufs Bild ziehen.</p>
+<div class="rxc" id="rxc"></div><div class="rxst"><canvas id="rxcv" aria-label="Animation der Reaktion auf Teilchenebene"></canvas><button class="rxre" id="rxre">↻ nochmal</button></div><div class="rxi" id="rxi" aria-live="polite"></div></div>
 <p style="font-size:13px;color:var(--mut);margin:16px 0 0">Beispiele aus deinem Material</p><div class="nbex" id="exs"></div><p style="font-size:13px;color:var(--mut);margin:12px 0 0">Probier auch (die letzten vier sind absichtlich falsch)</p><div class="nbex" id="trys"></div>
 <div class="nbtask" id="task"><p id="tq"></p><button id="tn">Nächste Aufgabe</button></div>
 </div>
@@ -1834,7 +1867,9 @@ else if(!via&&b.alt)corr.push(['info',`Heute schreibt man ${can.text}. Die Zahl 
 else if(!via&&b.usedAmin)corr.push(['info',`Auch richtig. In deinem Material heißt diese Verbindung ${can.text}.`]);
 else if(!via&&!b.notes.length&&nrm(raw).replace(/-/g,'')!==nrm(can.text).replace(/-/g,''))corr.push(['info',`Üblich geschrieben: ${can.text}`]);
 return{...R,ok:true,G,P:ch.P,top:ch.top,PC:ch.PC,S:ch.S,poly:b.poly,name:can,notes:b.notes,corr}}
-return{run,half,cond,key,sub,nrm,SUBD,ALK}})();
+function fromG(G,poly){G.C.forEach((c,i)=>{const v=c.nb.reduce((s,j)=>s+G.bo[key(i,j)],0)+c.att.reduce((s,a)=>s+(a==='=O'?2:1),0);c.h=4-v});
+if(G.C.some(c=>c.h<0))return null;const ch=chooseChain(G,[]);if(ch.S.bad)return null;const can=assemble(G,ch.P,ch.top,ch.PC,ch.S,!!poly);return{ok:true,G,P:ch.P,top:ch.top,PC:ch.PC,S:ch.S,poly:!!poly,name:can,notes:[],corr:[]}}
+return{run,half,cond,key,sub,nrm,SUBD,ALK,fromG}})();
 if(typeof module!=='undefined')module.exports=NB;
 
 const MOBV=matchMedia('(max-width:600px)').matches;
@@ -1844,7 +1879,7 @@ meth:{t:'meth',c:'#E8AE1E',bt:'#2a2000',cat:4,n:1},eth:{t:'eth',c:'#E8AE1E',bt:'
 an:{t:'an',c:'#7E868E',cat:5},en:{t:'en',c:'#E4572E',cat:5},saeure:{t:'säure',c:'#14957A',cat:6}};
 const ROWS=[['Polymer','poly'],['Wo? (Zahl)','p1 p2 p6 p16'],['Wie oft?','di'],['Seitengruppe','amino chlor phenyl'],['Stamm: Anzahl C','meth eth prop but pent hex'],['Bindung','an en'],['Gruppe am Ende','saeure']];
 const EX=[['Ethen','eth en'],['Chlorethen','chlor eth en'],['Propen','prop en'],['Phenylethen','phenyl eth en'],['Polyethen','poly eth en'],['Polychlorethen','poly chlor eth en'],['Polypropen','poly prop en'],['Polyphenylethen','poly phenyl eth en'],['Hexandisäure','hex an di saeure'],['1,6-Diaminohexan','p16 di amino hex an'],['6-Aminohexansäure','p6 amino hex an saeure']];
-const ALIAS={Ethen:'auch Ethylen',Polyethen:'= Polyethylen, PE',Chlorethen:'= Vinylchlorid, Monomer von PVC',Polychlorethen:'= Polyvinylchlorid, PVC',Propen:'= Propylen, Monomer von PP',Polypropen:'= Polypropylen, PP',Phenylethen:'= Styrol, Monomer von PS',Polyphenylethen:'= Polystyrol, PS',Hexandisäure:'Baustein von Nylon (AB 9)','1,6-Diaminohexan':'Baustein von Nylon (AB 9)','6-Aminohexansäure':'Baustein von Perlon, entsteht aus Caprolactam (AB 10)',Ethan:'kein C=C, kann nicht polymerisieren'};
+const ALIAS={Ethen:'auch Ethylen',Polyethen:'= Polyethylen, PE',Chlorethen:'= Vinylchlorid, Monomer von PVC',Polychlorethen:'= Polyvinylchlorid, PVC',Propen:'= Propylen, Monomer von PP',Polypropen:'= Polypropylen, PP',Phenylethen:'= Styrol, Monomer von PS',Polyphenylethen:'= Polystyrol, PS',Hexandisäure:'Baustein von Nylon (AB 9)','1,6-Diaminohexan':'Baustein von Nylon (AB 9)','6-Aminohexansäure':'Baustein von Perlon, entsteht aus Caprolactam (AB 10)',Ethan:'kein C=C, kann nicht polymerisieren',Tetrafluorethen:'Monomer von Teflon',Polytetrafluorethen:'= Teflon, PTFE'};
 const TASKS=[['Baue Ethen, das Monomer von PE.','Ethen'],['Baue den systematischen Namen von Vinylchlorid.','Chlorethen'],['Baue Polypropylen mit systematischem Namen.','Polypropen'],['Baue die Säure für Nylon: 6 C, an beiden Enden –COOH.','Hexandisäure'],['Baue das Amin für Nylon: 6 C, an C1 und C6 je –NH₂.','1,6-Diaminohexan'],['Baue den Perlon-Baustein: Säure an C1, –NH₂ an C6.','6-Aminohexansäure'],['Baue Polystyrol mit systematischem Namen.','Polyphenylethen']];
 let L=[],hl=null,ti=0,won=false;
 const tray=$id('tray'),line=$id('line');
@@ -2015,6 +2050,387 @@ function showTask(){const t=TASKS[ti%TASKS.length];won=false;$id('task').classLi
 function checkTask(R){const t=TASKS[ti%TASKS.length];if(!won&&R.ok&&R.name.text===t[1]&&!R.corr.some(c=>c[0]==='fix')){won=true;$id('task').classList.add('win');$id('tq').innerHTML=`<b>Richtig: ${t[1]}.</b> ${ALIAS[t[1]]?ALIAS[t[1]]+'.':''}`;
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches)nm.animate([{transform:'none'},{transform:'scale(1.04)'},{transform:'none'}],{duration:420,easing:'ease-out'})}}
 $id('tn').onclick=()=>{ti++;showTask();L=[];drawLine();nin.value='';runName('')};
+/* ===== Reaktions-Labor: gebauter Stoff + Reagenz ===== */
+let rxSet=()=>{};
+(()=>{
+const cv=$id('rxcv'),ctx=cv.getContext('2d'),MOB=MOBV,W=MOB?400:680,H=MOB?460:330,dpr=Math.min(2,window.devicePixelRatio||1);
+cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+const isDark=()=>{const m=document.documentElement.dataset.theme;return m?m==='dark':matchMedia('(prefers-color-scheme: dark)').matches};
+const hx=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),rgb=(c,a=1)=>`rgba(${c[0]|0},${c[1]|0},${c[2]|0},${a})`,mix=(a,b,t)=>a.map((v,i)=>v+(b[i]-v)*Math.max(0,Math.min(1,t)));
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),ease=t=>{t=cl(t);return t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2},seg=(t,a,b)=>ease((t-a)/(b-a)),lin=(t,a,b)=>cl((t-a)/(b-a)),lerp=(a,b,t)=>a+(b-a)*t,eo=t=>1-Math.pow(1-cl(t),3);
+const sb=NB.sub,TAU=Math.PI*2,RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const EC={C:hx('#5F5E5A'),H:hx('#F1EFE8'),O:hx('#E24B4A'),N:hx('#378ADD'),Cl:hx('#4E9A2A'),Br:hx('#9A3A1F'),F:hx('#9CC93E'),I:hx('#7A3FA0'),Cu:hx('#C8743A'),R:hx('#8E5BD0')};
+const ER={C:11,H:7.3,O:11,N:11,Cl:13,Br:14,F:10,I:15,Cu:13.5,R:12.5};
+const MAS=MOB?{x:12,y:34,w:376,h:300}:{x:16,y:30,w:528,h:282},MAF=MOB?{x:12,y:34,w:376,h:400}:{x:16,y:30,w:648,h:282};let MA=MAF;const setMA=b=>{MA=b?MAS:MAF};const SA=MOB?{x:12,y:346,w:376,h:100}:{x:556,y:138,w:112,h:180},TBX=MOB?{x:368,y:22}:{x:646,y:24};
+let DK=false,INK,MUT,CARD,clk=0,last=0;
+function theme(){DK=isDark();INK=DK?[236,234,228]:[38,37,34];MUT=DK?[160,158,150]:[118,116,110];CARD=DK?[40,41,44]:[255,255,255]}
+/* ---------- Molekül-Modell ---------- */
+const Mol=()=>({at:{},bd:[],chain:[],rings:[]});
+const addA=(M,id,el,x={})=>{M.at[id]={id,el,...x};return id},addB=(M,a,b,o=1)=>M.bd.push({a,b,o});
+function merge(M,N){Object.assign(M.at,N.at);M.bd.push(...N.bd);M.rings.push(...N.rings)}
+function molFromG(G,P,pre='',single=null){const M=Mol(),C=i=>pre+'c'+i;G.C.forEach((c,i)=>addA(M,C(i),'C'));
+for(const k in G.bo){const[a,b]=k.split('-').map(Number);addB(M,C(a),C(b),single===k?1:G.bo[k])}
+G.C.forEach((c,i)=>{c.att.forEach((a,k)=>{const id=C(i)+'a'+k;
+if(a==='=O'){addA(M,id,'O');addB(M,C(i),id,2)}
+else if(a==='OH'){addA(M,id,'O');addA(M,id+'h','H');addB(M,C(i),id);addB(M,id,id+'h')}
+else if(a==='NH2'){addA(M,id,'N');addA(M,id+'h0','H');addA(M,id+'h1','H');addB(M,C(i),id);addB(M,id,id+'h0');addB(M,id,id+'h1')}
+else if(a==='Ph'){const r=j=>id+'r'+j,ids=[];for(let j=0;j<6;j++)ids.push(addA(M,r(j),'C',{ring:id,ri:j}));for(let j=0;j<6;j++)addB(M,r(j),r((j+1)%6),1);addB(M,C(i),r(0));for(let j=1;j<6;j++){addA(M,r(j)+'h','H');addB(M,r(j),r(j)+'h')}M.rings.push(ids)}
+else{addA(M,id,a);addB(M,C(i),id)}});
+for(let k=0;k<c.h;k++){addA(M,C(i)+'h'+k,'H');addB(M,C(i),C(i)+'h'+k)}});M.chain=P.map(C);return M}
+function segMol(R,n){const pr=polyPair(R),k=NB.key(pr[0],pr[1]),M=Mol();for(let u=0;u<n;u++)merge(M,molFromG(R.G,R.P,'u'+u+':',k));
+for(let u=0;u<n-1;u++)addB(M,'u'+u+':c'+pr[1],'u'+(u+1)+':c'+pr[0]);M.chain=[];for(let u=0;u<n;u++)M.chain.push('u'+u+':c'+pr[0],'u'+u+':c'+pr[1]);M.stubs=[M.chain[0],M.chain[M.chain.length-1]];return M}
+function simple(pre,list,bonds){const M=Mol();list.forEach(([e,x,y],i)=>addA(M,pre+'a'+i,e,{x,y}));bonds.forEach(([a,b,o])=>addB(M,pre+'a'+a,pre+'a'+b,o));M.fixed=true;return M}
+const adjOf=M=>{const a={};for(const id in M.at)a[id]=[];M.bd.forEach(b=>{a[b.a].push(b.b);a[b.b].push(b.a)});return a},boOf=M=>{const o={};M.bd.forEach(b=>{o[b.a+'|'+b.b]=o[b.b+'|'+b.a]=b.o});return o};
+function blen(e1,e2,o){if(e1==='H'||e2==='H')return(e1==='C'||e2==='C')?30:27;const p=[e1,e2].sort().join('');
+return p==='CC'?(o===3?42:o===2?44:46):(p==='CO'||p==='CN')?(o===2?37:42):p==='CCl'?46:p==='BrC'?50:p==='CF'?38:p==='CI'?54:p==='CR'?46:42}
+function longest(M,adj){const A=M.at,ok=id=>A[id].el!=='H'&&A[id].ring===undefined&&(A[id].el==='C'||adj[id].filter(x=>A[x].el!=='H').length>=2);
+const nodes=Object.keys(A).filter(ok);if(!nodes.length)return[Object.keys(A)[0]];
+const bfs=s=>{const par={[s]:null},q=[s];let last=s;while(q.length){const x=q.shift();last=x;adj[x].forEach(y=>{if(ok(y)&&!(y in par)){par[y]=x;q.push(y)}})}return{last,par}};
+const a=bfs(nodes[0]).last,r=bfs(a),p=[];let x=r.last;while(x!==null){p.push(x);x=r.par[x]}return p}
+const wrap=a=>((a%TAU)+TAU+Math.PI)%TAU-Math.PI;
+function pick(ex,k,out){const E=[...ex],res=[];for(let j=0;j<k;j++){let best=0,bs=-1e9;for(let d=0;d<360;d+=10){const a=d*Math.PI/180;let m=1e9;E.forEach(e=>m=Math.min(m,Math.abs(wrap(a-e))));const s=m+.25*Math.cos(a-out);if(s>bs){bs=s;best=a}}E.push(best);res.push(best)}return res}
+function layout(M){if(M.fixed)return M;const A=M.at,adj=adjOf(M),bo=boOf(M);const ch=M.chain&&M.chain.length?M.chain:longest(M,adj);M.chain=ch;
+const pos={},Z=11,n=ch.length;let x=0;ch.forEach((id,i)=>{if(i){const L=blen(A[ch[i-1]].el,A[id].el,bo[ch[i-1]+'|'+id]);x+=Math.sqrt(Math.max(1,L*L-(n>1?(2*Z)**2:0)))}pos[id]=[x,n>1?(i%2?Z:-Z):0]});
+const inCh=new Set(ch),q=[...ch];let alt=0;const cx=x/2;
+while(q.length){const a=q.shift(),pa=pos[a],kids=adj[a].filter(y=>!(y in pos));if(!kids.length)continue;
+kids.sort((u,v)=>(A[u].el==='H')-(A[v].el==='H'));const ex=adj[a].filter(y=>y in pos).map(y=>Math.atan2(pos[y][1]-pa[1],pos[y][0]-pa[0]));
+const out=Math.hypot(pa[0]-cx,pa[1])>4?Math.atan2(pa[1],pa[0]-cx):-Math.PI/2;let ang;
+if(inCh.has(a)&&ex.length===2&&kids.length<=2){const bis=Math.atan2(Math.sin(ex[0])+Math.sin(ex[1]),Math.cos(ex[0])+Math.cos(ex[1]))+Math.PI;
+if(kids.length===1)ang=[bis];else{const hv=kids.filter(k=>A[k].el!=='H').length,side=hv?(alt++%2?1:-1):(pa[1]>0?1:-1);ang=[side*Math.PI/2,-side*Math.PI/2]}}
+else if(ex.length===0)ang=kids.map((_,j)=>j*TAU/kids.length);
+else if(ex.length===1){const e=ex[0],deg=kids.length+1;if((A[a].el==='O')&&kids.length===1){const s1=e+1.9,s2=e-1.9;ang=[Math.cos(s1-out)>=Math.cos(s2-out)?s1:s2]}
+else{const st=[];for(let j=1;j<deg;j++)st.push(e+j*TAU/deg);st.sort((u,v)=>Math.cos(v-e-Math.PI)-Math.cos(u-e-Math.PI));ang=st}}
+else ang=pick(ex,kids.length,out);
+kids.forEach((k,j)=>{const an=ang[j];if(A[k].ring!==undefined&&A[k].ri===0){const R=40,L=46,c=[pa[0]+Math.cos(an)*(L+R),pa[1]+Math.sin(an)*(L+R)];for(let r=0;r<6;r++){const id=A[k].ring+'r'+r,b=an+Math.PI+r*Math.PI/3;pos[id]=[c[0]+Math.cos(b)*R,c[1]+Math.sin(b)*R];q.push(id)}}
+else{const L=blen(A[a].el,A[k].el,bo[a+'|'+k]);pos[k]=[pa[0]+Math.cos(an)*L,pa[1]+Math.sin(an)*L];q.push(k)}})}
+for(const id in A){const p=pos[id]||[0,0];A[id].x=p[0];A[id].y=p[1]}return M}
+const P=a=>[a.x,a.y];
+function fit(Pp,Q,refl=true){const n=Pp.length;if(!n)return p=>p;const av=L=>[L.reduce((s,p)=>s+p[0],0)/n,L.reduce((s,p)=>s+p[1],0)/n],cp=av(Pp),cq=av(Q);if(n===1)return p=>[p[0]-cp[0]+cq[0],p[1]-cp[1]+cq[1]];
+const tr=rf=>{let sxx=0,sxy=0;for(let i=0;i<n;i++){const px=Pp[i][0]-cp[0],py=(Pp[i][1]-cp[1])*(rf?-1:1),qx=Q[i][0]-cq[0],qy=Q[i][1]-cq[1];sxx+=px*qx+py*qy;sxy+=px*qy-py*qx}
+const th=Math.atan2(sxy,sxx),c=Math.cos(th),s=Math.sin(th),f=p=>{const px=p[0]-cp[0],py=(p[1]-cp[1])*(rf?-1:1);return[c*px-s*py+cq[0],s*px+c*py+cq[1]]};let e=0;for(let i=0;i<n;i++){const r=f(Pp[i]);e+=(r[0]-Q[i][0])**2+(r[1]-Q[i][1])**2}return{f,e}};
+const a=tr(false);if(!refl)return a.f;const b=tr(true);return a.e<=b.e+1e-6?a.f:b.f}
+const PERM={};function perms(n){if(PERM[n])return PERM[n];const out=[],go=(a,r)=>{if(!r.length)return out.push(a);r.forEach((x,i)=>go([...a,x],r.filter((_,j)=>j!==i)))};go([],[...Array(n).keys()]);return PERM[n]=out}
+function permute(M,start){const adj=adjOf(M),A=M.at;for(const a in A){if(A[a].el==='H')continue;const T=adj[a].filter(k=>adj[k].length===1&&start[k]);if(T.length<2||T.length>4)continue;
+const pa=P(A[a]),ang=T.map(k=>Math.atan2(A[k].y-pa[1],A[k].x-pa[0])),len=T.map(k=>Math.hypot(A[k].x-pa[0],A[k].y-pa[1]));let best=null,bc=1e18;
+perms(T.length).forEach(pm=>{let c=0;T.forEach((k,i)=>{const an=ang[pm[i]];c+=Math.hypot(pa[0]+Math.cos(an)*len[i]-start[k][0],pa[1]+Math.sin(an)*len[i]-start[k][1])});if(c<bc){bc=c;best=pm}});
+T.forEach((k,i)=>{const an=ang[best[i]];A[k].x=pa[0]+Math.cos(an)*len[i];A[k].y=pa[1]+Math.sin(an)*len[i]})}}
+function box(Ms){let b=[1e9,1e9,-1e9,-1e9];Ms.forEach(M=>{for(const id in M.at){const a=M.at[id],r=ER[a.el]||10;b=[Math.min(b[0],a.x-r),Math.min(b[1],a.y-r),Math.max(b[2],a.x+r),Math.max(b[3],a.y+r)]}});return{x0:b[0],y0:b[1],w:b[2]-b[0],h:b[3]-b[1],cx:(b[0]+b[2])/2,cy:(b[1]+b[3])/2}}
+function count(M,ids){const c={};(ids||Object.keys(M.at)).forEach(id=>{const e=M.at[id].el;c[e]=(c[e]||0)+1});return c}
+function formula(c,mul=1){const ord=['C','H',...Object.keys(c).filter(e=>e!=='C'&&e!=='H').sort()];return ord.filter(e=>c[e]).map(e=>e+(c[e]*mul>1?sb(c[e]*mul):'')).join('')}
+/* Halbstrukturformel für Moleküle, die der Namensbaukasten nicht kennt (Ester, Amide) */
+function condMol(M){const A=M.at,adj=adjOf(M),bo=boOf(M),ch=longest(M,adj),inC=new Set(ch),n=ch.length;
+const branch=(x,from)=>{const seen=new Set([from]),st=[x],c={};let ring=false;while(st.length){const y=st.pop();if(seen.has(y))continue;seen.add(y);if(A[y].ring!==undefined)ring=true;c[A[y].el]=(c[A[y].el]||0)+1;adj[y].forEach(z=>{if(!seen.has(z))st.push(z)})}return ring&&c.C===6?'C₆H₅':formula(c)};
+const tok=(id,i)=>{const a=A[id],ks=adj[id].filter(y=>!inC.has(y)),h=ks.filter(y=>A[y].el==='H').length,oth=ks.filter(y=>A[y].el!=='H');const end=i===0?'L':i===n-1?'R':'';
+let dO=false,oh=0,nh=0,rest='';oth.forEach(y=>{const e=A[y].el,deg=adj[y].length;if(e==='O'&&bo[id+'|'+y]===2)dO=true;else if(e==='O'&&deg===2)oh++;else if(e==='N'&&deg===3)nh++;else if(['Cl','Br','F','I'].includes(e))rest+=e;else rest+='('+branch(y,id)+')'});
+const hp=h?'H'+(h>1?sb(h):''):'';if(a.el==='O')return'O';if(a.el==='N')return'N'+hp;
+if(dO&&oh)return end==='L'?'HOOC':'COOH';let core='C'+hp+(dO?'O':'');let pre='',post='';
+if(oh){if(end==='L'){pre='HO–'}else if(end==='R'){post='–OH'}else post+='(OH)'}if(nh){if(end==='L'&&!pre){pre='H₂N–'}else if(end==='R'&&!post){post='–NH₂'}else post+='(NH₂)'}
+return pre+core+rest+post};
+const T=ch.map(tok),B=ch.slice(0,-1).map((id,i)=>{const o=bo[id+'|'+ch[i+1]];return o===2?'=':o===3?'≡':'–'});
+let out='',i=0;while(i<T.length){let j=i;if(T[i]==='CH₂')while(j+1<T.length&&T[j+1]==='CH₂'&&B[j]==='–')j++;const k=j-i+1;out+=k>=3?'(CH₂)'+sb(k):T.slice(i,j+1).join('–');if(j<T.length-1)out+=B[j];i=j+1}
+return out.replace(/CO–O–/g,'COO–').replace(/–O–OC/g,'–OOC')}
+const hs=R=>halfRes(R).map(t=>t[0]).join('');
+/* ---------- Reagenzien ---------- */
+const RG={br2:p=>simple(p,[['Br',-26,0],['Br',26,0]],[[0,1,1]]),h2:p=>simple(p,[['H',-15,0],['H',15,0]],[[0,1,1]]),hcl:p=>simple(p,[['H',-18,0],['Cl',18,0]],[[0,1,1]]),
+h2o:p=>simple(p,[['O',0,-6],['H',-22,10],['H',22,10]],[[0,1,1],[0,2,1]]),o2:p=>simple(p,[['O',-18,0],['O',18,0]],[[0,1,2]]),cuo:p=>simple(p,[['Cu',-19,0],['O',19,0]],[[0,1,2]]),st:p=>simple(p,[['R',0,0]],[])};
+const BYP={h2o:(s)=>({lab:'H₂O',M:simple('',[['O',0,-6],['H',-22,10],['H',22,10]],[[0,1,1],[0,2,1]]),src:s}),hx:(x,s)=>({lab:'H'+x,M:simple('',[['H',-20,0],[x,x==='Br'?22:18,0]],[[0,1,1]]),src:s}),
+cu:s=>({lab:'Cu',M:simple('',[['Cu',0,0]],[]),src:s}),co2:s=>({lab:'CO₂',M:simple('',[['O',-37,0],['C',0,0],['O',37,0]],[[0,1,2],[1,2,2]]),src:s}),x2:(x,s)=>({lab:x+'₂',M:simple('',[[x,-24,0],[x,24,0]],[[0,1,1]]),src:s}),n2:s=>({lab:'N₂',M:simple('',[['N',-15,0],['N',15,0]],[[0,1,3]]),src:s})};
+const ENG={};const eng=n=>ENG[n]||(ENG[n]=NB.run(n));
+function engMol(name,pre){const R=eng(name);return layout(molFromG(R.G,R.P,pre))}
+const cpG=G=>({C:G.C.map(c=>({nb:[...c.nb],att:[...c.att],h:c.h})),bo:{...G.bo}});
+function firstMulti(R){for(let i=0;i<R.P.length-1;i++){const k=NB.key(R.P[i],R.P[i+1]),o=R.G.bo[k];if(o>1)return{a:R.P[i],b:R.P[i+1],k,o}}return null}
+function groups(R){const g={acid:[],oh:[],nh:[],ald:[],ph:false,hal:false};R.G.C.forEach((c,i)=>{const o=c.att.includes('=O');c.att.forEach((a,k)=>{if(a==='OH'&&o)g.acid.push([i,k,c.att.indexOf('=O')]);else if(a==='OH')g.oh.push([i,k]);else if(a==='NH2')g.nh.push([i,k]);else if(a==='Ph')g.ph=true;else if(['Cl','Br','F','I'].includes(a))g.hal=true});if(o&&!c.att.includes('OH')&&c.nb.length<=1)g.ald.push(i)});g.n=g.acid.length+g.oh.length+g.nh.length;return g}
+const COL={add:'#E4572E',sub:'#2F6FD6',burn:'#D8402E',ox:'#B5651D',kond:'#14957A',poly:'#C9302C',none:'#7E868E'};
+const RK=[{k:'br2',t:'Br₂',s:'Bromwasser',c:'#9A3A1F',f:'Br₂'},{k:'h2',t:'H₂',s:'Wasserstoff',c:'#6F7780',f:'H₂'},{k:'hcl',t:'HCl',s:'Chlorwasserstoff',c:'#3E8E2E',f:'HCl'},{k:'h2o',t:'H₂O',s:'Wasser',c:'#2F6FD6',f:'H₂O'},
+{k:'o2',t:'O₂',s:'anzünden',c:'#D8402E',f:'O₂'},{k:'cuo',t:'CuO',s:'Kupferoxid, heiß',c:'#B5651D',f:'CuO'},{k:'st',t:'R•',s:'Starter',c:'#8E5BD0',f:'R•'},{k:'alk',t:'Ethanol',s:'Alkohol',c:'#14957A'},{k:'sre',t:'Ethansäure',s:'Carbonsäure',c:'#0F7A63'},{k:'amn',t:'Aminomethan',s:'Amin',c:'#2F6FD6'}];
+function partner(k,g){const di=g&&g.n>=2;return k==='alk'?(di?'Ethan-1,2-diol':'Ethanol'):k==='sre'?(di?'Hexandisäure':'Ethansäure'):(di?'1,6-Diaminohexan':'Aminomethan')}
+/* ---------- Reaktionsregeln ---------- */
+const base=R=>layout(R.poly?segMol(R,4):molFromG(R.G,R.P,''));
+const LN=(a,b)=>[a,b];
+function none(R,k,why,obs,extra={}){const g='g0:';const M=reagMol(k,g,R);return{kind:'none',type:'keine Reaktion',col:COL.none,M0:base(R),regs:[{M,pairs:[[Object.keys(M.at)[0],{at:extra.at||null,d:70}]]}],lines:[LN('Warum nicht',why),...(obs?[LN('Beobachtung',obs)]:[])],tube:extra.tube,uvBtn:extra.uvBtn,k}}
+function reagMol(k,pre,R){if(RG[k])return RG[k](pre);const n=partner(k,R&&!R.poly?groups(R):null);return engMol(n,pre)}
+function prodFrom(G,R0){const R1=NB.fromG(G,false);return R1}
+function addition(R,mb,k){const G=cpG(R.G),map={},g='g0:',M=RG[k](g);G.bo[mb.k]--;
+const ha=R.G.C[mb.a].h,hb=R.G.C[mb.b].h,tri=mb.o===3;let A=mb.a,B=mb.b,XA,XB,SA_,SB_;
+if(k==='br2'){XA='Br';XB='Br';SA_=[g+'a0'];SB_=[g+'a1']}else if(k==='h2'){XA='H';XB='H';SA_=[g+'a0'];SB_=[g+'a1']}
+else if(k==='hcl'){if(hb>ha){A=mb.b;B=mb.a}XA='H';XB='Cl';SA_=[g+'a0'];SB_=[g+'a1']}
+else{if(hb>ha){A=mb.b;B=mb.a}XA='H';XB='OH';SA_=[g+'a2'];SB_=[g+'a0',g+'a1']}
+const put=(c,x,s)=>{if(x==='H'){map['c'+c+'h'+G.C[c].h]=s[0];G.C[c].h++}else{const ai=G.C[c].att.length;G.C[c].att.push(x);const id='c'+c+'a'+ai;map[id]=s[0];if(x==='OH')map[id+'h']=s[1]}};put(A,XA,SA_);put(B,XB,SB_);
+const R1=NB.fromG(G,false);if(!R1)return null;const M1=layout(molFromG(R1.G,R1.P,''));
+const pairs=k==='h2o'?[[g+'a2',{at:'c'+A,d:44}],[g+'a0',{at:'c'+B,d:48}]]:[[SA_[0],{at:'c'+A,d:48}],[SB_[0],{at:'c'+B,d:48}]];
+return{kind:'react',M0:base(R),regs:[{M,pairs,site:['c'+A,'c'+B]}],M1,map,byp:[],R1,tri,A,B}}
+function rxBr2(R,g,mb,o){if(mb){const s=addition(R,mb,'br2');const p=s.R1.name.text;return{...s,type:'Addition',col:COL.add,name:p,next:p,eq:`${hs(R)} + Br₂ → ${hs(s.R1)}`,tube:{k:'br2',ch:1},
+lines:[LN('Was passiert',mb.o===3?'Eine der drei Bindungen zwischen den C-Atomen klappt auf. An jedes der beiden C-Atome hängt sich ein Br-Atom. Übrig bleibt eine Doppelbindung, die mit mehr Brom nochmal reagieren kann.':'Die Doppelbindung klappt auf, sie wird zur Einfachbindung. An jedes der beiden C-Atome hängt sich ein Br-Atom. Aus zwei Molekülen wird eins, nichts wird abgespalten.'),
+LN('Warum hier','An der Mehrfachbindung sitzen viele Elektronen auf engem Raum. Das Br₂-Molekül wird davon angezogen, polarisiert und bricht auseinander.'),LN('Beobachtung','Das braune Bromwasser wird farblos. Das ist der Nachweis für C=C-Doppelbindungen.')]}}
+const ch=R.G.C.map((c,i)=>[i,c.h,c.nb.length]).filter(x=>x[1]>0);
+if(!o.uv)return none(R,'br2',g.ph?'Keine Doppelbindung in der Kette. Der Benzolring sieht zwar so aus, ist aber besonders stabil (aromatisch). Brom lagert sich da nicht an.':'Keine Doppel- oder Dreifachbindung, an die sich Brom anlagern könnte. Im Dunkeln passiert deshalb nichts.','Das Bromwasser bleibt braun.',{tube:{k:'br2',ch:0},uvBtn:ch.length>0});
+if(!ch.length)return none(R,'br2','Es gibt kein H-Atom, das Brom ersetzen könnte.','Das Bromwasser bleibt braun.',{tube:{k:'br2',ch:0}});
+ch.sort((x,y)=>y[2]-x[2]||R.P.indexOf(x[0])-R.P.indexOf(y[0]));const c=ch[0][0],h=R.G.C[c].h,G=cpG(R.G),gg='g0:',M=RG.br2(gg),hid='c'+c+'h'+(h-1);
+G.C[c].att.push('Br');const R1=NB.fromG(G,false),map={['c'+c+'a'+(G.C[c].att.length-1)]:gg+'a0'};const M1=layout(molFromG(R1.G,R1.P,''));
+return{kind:'react',type:'Substitution',col:COL.sub,M0:base(R),regs:[{M,pairs:[[gg+'a1',{at:hid,d:30}],[gg+'a0',{at:hid,d:82}]]}],M1,map,byp:[BYP.hx('Br',{a0:hid,a1:gg+'a1'})],R1,uv:1,name:R1.name.text,next:R1.name.text,
+eq:`${hs(R)} + Br₂ → ${hs(R1)} + HBr`,tube:{k:'br2',ch:1,slow:1},lines:[LN('Was passiert','UV-Licht spaltet Br₂ in zwei einzelne Br-Atome (Radikale). Ein Br-Atom ersetzt ein H-Atom am Molekül, das H geht mit dem anderen Br als HBr weg.'),
+LN('Warum nur mit Licht','Ohne Doppelbindung kann sich nichts anlagern. Erst das Licht macht Brom so reaktiv, dass es eine C–H-Bindung knackt.'),LN('Gut zu wissen','Je nachdem welches H ersetzt wird, entstehen auch andere Produkte. Brom greift am liebsten dort an, wo das C-Atom die meisten C-Nachbarn hat.'),LN('Beobachtung','Das Bromwasser entfärbt sich langsam. HBr färbt feuchtes Indikatorpapier rot.')]}}
+function rxH2(R,g,mb){if(!mb)return none(R,'h2',g.ph?'Keine Doppelbindung in der Kette, und der Benzolring reagiert so nicht. Ohne Mehrfachbindung kann sich nichts anlagern.':'Keine Doppel- oder Dreifachbindung. Eine Addition braucht eine Mehrfachbindung, die aufklappen kann.','Nichts passiert.');
+const s=addition(R,mb,'h2');const p=s.R1.name.text;return{...s,type:'Addition (Hydrierung)',col:COL.add,name:p,next:p,eq:`${hs(R)} + H₂ → ${hs(s.R1)}`,
+lines:[LN('Was passiert',mb.o===3?'Eine Bindung der Dreifachbindung klappt auf, an jedes C-Atom kommt ein H-Atom. Aus dem Alkin wird ein Alken.':'Die Doppelbindung klappt auf, an jedes C-Atom kommt ein H-Atom. Aus dem Alken wird ein Alkan.'),LN('Bedingung','Läuft nur mit Katalysator (Platin oder Nickel). Der spaltet das H₂-Molekül auf.'),LN('Beobachtung','Man sieht nichts, das Gas wird einfach verbraucht.')]}}
+function rxHCl(R,g,mb){if(!mb)return none(R,'hcl','Keine Doppel- oder Dreifachbindung, an die sich HCl anlagern kann.','Nichts passiert.');const s=addition(R,mb,'hcl');const p=s.R1.name.text,eth=R.name.text==='Ethin';
+return{...s,type:'Addition',col:COL.add,name:p,next:p,sub:eth?'= Vinylchlorid, das Monomer für PVC':'',eq:`${hs(R)} + HCl → ${hs(s.R1)}`,
+lines:[LN('Was passiert',(mb.o===3?'Eine Bindung der Dreifachbindung klappt auf. ':'Die Doppelbindung klappt auf. ')+'Das H geht an das C-Atom, das schon mehr H-Atome hat, das Cl an das andere.'),...(eth?[LN('Wichtig','So stellt die Industrie Chlorethen (Vinylchlorid) her. Daraus wird durch Polymerisation PVC.')]:[]),LN('Beobachtung','Kein Farbumschlag. Das Gas wird verbraucht.')]}}
+function rxH2O(R,g,mb){if(!mb)return none(R,'h2o','Keine Doppelbindung, an die sich Wasser anlagern kann. Der Stoff löst sich höchstens oder schwimmt oben.','Nichts passiert.');
+if(mb.o===3)return none(R,'h2o','An Dreifachbindungen geht das nur mit besonderem Katalysator, und das Produkt lagert sich danach um. Kommt in deinem Material nicht vor.','Nichts passiert.');
+const s=addition(R,mb,'h2o');const p=s.R1.name.text;return{...s,type:'Addition (Hydratisierung)',col:COL.add,name:p,next:p,eq:`${hs(R)} + H₂O → ${hs(s.R1)}`,
+lines:[LN('Was passiert','Die Doppelbindung klappt auf. Das Wassermolekül teilt sich: OH an das eine C-Atom, H an das andere. Aus dem Alken wird ein Alkohol.'),LN('Bedingung','Braucht Säure als Katalysator und Wärme.'),LN('Regel','Das H geht an das C-Atom mit den meisten H-Atomen, die OH-Gruppe an das andere.')]}}
+function rxCuO(R,g){const gg='g0:',M=RG.cuo(gg);
+if(g.oh.length){const[c,k]=g.oh[0],h=R.G.C[c].h;if(!h)return none(R,'cuo','Am C-Atom mit der OH-Gruppe sitzt kein H-Atom mehr. Für die Oxidation muss es aber eins abgeben. Tertiäre Alkohole reagieren deshalb nicht.','Das Kupferoxid bleibt schwarz.',{tube:{k:'cuo',ch:0},at:'c'+c+'a'+k+'h'});
+const G=cpG(R.G);G.C[c].att[k]='=O';const R1=NB.fromG(G,false);const M1=layout(molFromG(R1.G,R1.P,''));const oid='c'+c+'a'+k,hO=oid+'h',hC='c'+c+'h'+(h-1),ket=R1.top==='on';
+return{kind:'react',type:'Oxidation',col:COL.ox,M0:base(R),regs:[{M,pairs:[[gg+'a1',{at:hO,d:34}],[gg+'a0',{at:hO,d:72}]]}],M1,map:{},byp:[BYP.h2o({a0:gg+'a1',a1:hO,a2:hC}),BYP.cu({a0:gg+'a0'})],R1,name:R1.name.text,next:R1.name.text,
+sub:ket?'ein Keton':'ein Aldehyd',eq:`${hs(R)} + CuO → ${hs(R1)} + Cu + H₂O`,tube:{k:'cuo',ch:1},lines:[LN('Was passiert','Das C-Atom mit der OH-Gruppe gibt zwei H-Atome ab: eins vom O, eins vom C. Sie landen mit dem O aus dem Kupferoxid im Wasser. Zwischen C und O entsteht eine Doppelbindung.'),
+LN('Ergebnis',ket?'Die OH-Gruppe saß in der Mitte der Kette (sekundärer Alkohol), deshalb entsteht ein Keton.':'Die OH-Gruppe saß am Kettenende (primärer Alkohol), deshalb entsteht ein Aldehyd.'),LN('Beobachtung','Das schwarze Kupferoxid wird zu rotbraunem Kupfer.')]}}
+if(g.ald.length){const c=g.ald[0],h=R.G.C[c].h,G=cpG(R.G);G.C[c].att.push('OH');const R1=NB.fromG(G,false),M1=layout(molFromG(R1.G,R1.P,'')),nid='c'+c+'a'+(G.C[c].att.length-1),hC='c'+c+'h'+(h-1);
+return{kind:'react',type:'Oxidation',col:COL.ox,M0:base(R),regs:[{M,pairs:[[gg+'a1',{at:hC,d:34}],[gg+'a0',{at:hC,d:72}]]}],M1,map:{[nid]:gg+'a1',[nid+'h']:hC},byp:[BYP.cu({a0:gg+'a0'})],R1,name:R1.name.text,next:R1.name.text,sub:'eine Carbonsäure',
+eq:`${hs(R)} + CuO → ${hs(R1)} + Cu`,tube:{k:'cuo',ch:1},lines:[LN('Was passiert','Das O-Atom aus dem Kupferoxid schiebt sich zwischen das C-Atom und sein H-Atom. Aus der CHO-Gruppe wird eine COOH-Gruppe.'),LN('Merke','Aldehyde lassen sich leicht weiter oxidieren, zur Carbonsäure. Ketone nicht.'),LN('Beobachtung','Schwarzes Kupferoxid wird zu rotbraunem Kupfer.')]}}
+return none(R,'cuo',R.top==='on'?'Ketone haben am C=O-Atom kein H mehr, das abgegeben werden kann. Sie lassen sich nicht weiter oxidieren.':'Heißes Kupferoxid oxidiert nur Alkohole (OH-Gruppe) und Aldehyde (CHO-Gruppe). Davon hat dieser Stoff keine.','Das Kupferoxid bleibt schwarz.',{tube:{k:'cuo',ch:0}})}
+function alkyl(R,c){const multi=Object.values(R.G.bo).some(o=>o>1),atts=R.G.C.reduce((s,x)=>s+x.att.length,0);
+if(R.G.C.length===R.P.length&&!multi&&atts===1&&(c===R.P[0]||c===R.P[R.P.length-1]))return NB.ALK[R.P.length-1];return'('+R.name.text.replace(/-?ol$/,'yl').replace(/^Amino/,'')+')'}
+function rxKond(R,g,k){const pn=partner(k,g),Rp=eng(pn),gp=groups(Rp),pre='g0:';
+const need=k==='alk'?'acid':k==='amn'?'acid':(g.oh.length?'oh':g.nh.length?'nh':null);
+if(k!=='sre'&&!g.acid.length)return none(R,k,k==='alk'?'Ein Alkohol reagiert mit einer Carbonsäure (COOH-Gruppe) zum Ester. Dieser Stoff hat keine COOH-Gruppe.'+(g.oh.length?' Zwei Alkohole verbinden sich so nicht.':''):'Ein Amin reagiert mit einer Carbonsäure (COOH-Gruppe) zum Amid. Dieser Stoff hat keine COOH-Gruppe.','Nichts passiert.');
+if(k==='sre'&&!need)return none(R,k,'Eine Carbonsäure reagiert mit einer OH-Gruppe (zum Ester) oder einer NH₂-Gruppe (zum Amid). Dieser Stoff hat keine davon.'+(g.acid.length?' Zwei Säuren verbinden sich so nicht.':''),'Nichts passiert.');
+const U=base(R),Pm=engMol(pn,pre);let acid,nuc,acidIsU;
+if(k==='sre'){acidIsU=false;const[c,ko]=gp.acid[0];acid={C:pre+'c'+c,O:pre+'c'+c+'a'+ko};const[c2,k2]=need==='oh'?g.oh[0]:g.nh[0];nuc={C:'c'+c2,X:'c'+c2+'a'+k2,H:'c'+c2+'a'+k2+(need==='oh'?'h':'h0'),N:need==='nh'}}
+else{acidIsU=true;const[c,ko]=g.acid[0];acid={C:'c'+c,O:'c'+c+'a'+ko};const[c2,k2]=k==='alk'?gp.oh[0]:gp.nh[0];nuc={C:pre+'c'+c2,X:pre+'c'+c2+'a'+k2,H:pre+'c'+c2+'a'+k2+(k==='alk'?'h':'h0'),N:k==='amn'}}
+const M1=Mol();merge(M1,JSON.parse(JSON.stringify(U)));merge(M1,JSON.parse(JSON.stringify(Pm)));const gone=new Set([acid.O,acid.O+'h',nuc.H]);gone.forEach(id=>delete M1.at[id]);M1.bd=M1.bd.filter(b=>!gone.has(b.a)&&!gone.has(b.b));addB(M1,acid.C,nuc.X);M1.chain=[];layout(M1);
+const poly=g.n>=2&&gp.n>=2,amid=nuc.N,nylon=poly&&amid&&[R.name.text,pn].includes('Hexandisäure')&&[R.name.text,pn].includes('1,6-Diaminohexan');
+const acidName=acidIsU?R.name.text:pn,nucR=acidIsU?Rp:R,nucC=+nuc.C.split('c').pop();
+const name=poly?(amid?(nylon?'Nylon (Polyamid 6.6)':'Polyamid'):'Polyester'):amid?'N-'+cap(alkyl(nucR,nucC))+acidName.replace(/säure$/,'').toLowerCase()+'amid':acidName+alkyl(nucR,nucC)+'ester';
+const mover=acidIsU?nuc.H:acid.O+'h',target=acidIsU?acid.O+'h':nuc.H;
+const open=[];for(const id in M1.at){const a=M1.at[id],ad=M1.bd.filter(b=>b.a===id||b.b===id).map(b=>b.a===id?b.b:b.a);if((a.el==='O'&&ad.length===2&&ad.some(x=>M1.at[x].el==='H'))||(a.el==='N'&&ad.filter(x=>M1.at[x].el==='H').length===2))open.push(id)}
+const lines=[LN('Was passiert',amid?'Die OH-Gruppe der Säure und ein H-Atom der NH₂-Gruppe gehen zusammen als Wasser weg. C und N verbinden sich, es entsteht eine Amidbindung (CO–NH).':'Die OH-Gruppe der Säure und das H-Atom aus der OH-Gruppe des Alkohols gehen zusammen als Wasser weg. Die beiden Reste verbinden sich über das O-Atom des Alkohols.')];
+if(poly)lines.push(LN('Warum eine Kette','Beide Moleküle haben zwei reaktive Enden. Nach der ersten Verknüpfung ist an jedem Ende noch eine Gruppe frei (leuchtet), also geht es immer weiter. Bei jedem Schritt wird ein Wassermolekül frei.'),LN('Reaktionstyp','Polykondensation: viele Moleküle verbinden sich, kleine Moleküle (Wasser) werden abgespalten.'));
+else lines.push(LN('Reaktionstyp','Kondensation: Zwei Moleküle verbinden sich, ein kleines Molekül (hier Wasser) wird abgespalten.'));
+if(nylon)lines.push(LN('Bekannt als','Hexandisäure und 1,6-Diaminohexan ergeben Nylon. Die 6.6 steht für je 6 C-Atome in beiden Bausteinen.'));
+if(g.acid.length&&g.nh.length)lines.push(LN('Perlon','6-Aminohexansäure hat beide Gruppen in einem Molekül. Daraus allein entsteht Perlon (Polyamid 6).'));
+if(!poly&&!amid)lines.push(LN('Beobachtung','Ester riechen oft fruchtig oder nach Klebstoff. Bedingung: etwas Schwefelsäure als Katalysator, erhitzen.'));
+return{kind:'react',type:poly?'Polykondensation':'Kondensation',col:COL.kond,M0:U,regs:[{M:Pm,pairs:[[mover,{at:target,d:30}]]}],M1,map:{},byp:[BYP.h2o({a0:acid.O,a1:acid.O+'h',a2:nuc.H})],name,sub:poly?'Ausschnitt: echt sind es Tausende Bausteine':amid?'ein Amid':'ein Ester',open:poly?open:[],
+eq:`${hs(R)} + ${hs(Rp)} → ${condMol(M1)} + H₂O`,lines}}
+const cap=s=>s.replace(/^\(/,'(').replace(/^([a-zäöü(])/,m=>m.toUpperCase()).replace(/^\((.)/,(m,c)=>'('+c.toUpperCase());
+function rxStart(R,g,mb){if(!mb)return none(R,'st','Ohne C=C-Doppelbindung gibt es nichts, was aufklappen und sich verketten kann. Für eine Polymerisation braucht das Monomer eine Doppelbindung.','Nichts passiert.');
+if(mb.o===3)return none(R,'st','Alkine wie Ethin polymerisieren anders (zu Polyacetylen). Kommt in deinem Material nicht vor.','Nichts passiert.');
+if(Object.values(R.G.bo).filter(o=>o>1).length>1)return none(R,'st','Mit zwei Doppelbindungen werden die Ketten zusätzlich vernetzt (so entsteht Gummi). Das zeichnet der Baukasten nicht.','Nichts passiert.');
+if(R.top)return none(R,'st','Polymere aus Monomeren mit Säure- oder OH-Gruppe zeichnet der Baukasten nicht. In deinem Material kommen PE, PVC, PP und PS vor.','Nichts passiert.');
+const Rp=NB.fromG(cpG(R.G),true),pr=polyPair(R),M1=segMol(R,4),sid='g0:a0';addA(M1,sid,'R');addB(M1,sid,'u0:c'+pr[0]);M1.chain=[sid,...M1.chain];M1.stubs=[M1.chain[M1.chain.length-1]];layout(M1);
+const mons=[0,1,2,3].map(u=>layout(molFromG(R.G,R.P,'u'+u+':')));const nm=Rp.name.text;
+return{kind:'poly',type:'Polymerisation',col:COL.poly,M1,mons,pr,name:nm,next:nm,sub:(ALIAS[nm]?ALIAS[nm]+'. ':'')+'Ausschnitt mit 4 Bausteinen',eq:`n ${hs(R)} → ${hs(Rp)}`,
+lines:[LN('Was passiert','Der Starter ist ein Radikal: ein Teilchen mit einem ungepaarten Elektron (•). Er klappt die Doppelbindung des ersten Monomers auf und bindet sich an ein C-Atom. Das ungepaarte Elektron sitzt jetzt am anderen C-Atom und greift das nächste Monomer an. So wächst die Kette.'),
+LN('Warum es klappt','Nur Monomere mit C=C-Doppelbindung können so verketten. Es entsteht kein Nebenprodukt, jedes Atom landet im Polymer.'),LN('Echt','Eine echte Kette hat Tausende Bausteine. Sie hört auf, wenn zwei Radikal-Enden aufeinandertreffen.'),LN('Beobachtung','Aus dem gasförmigen oder flüssigen Monomer wird ein fester Kunststoff.')]}}
+function bal(c){const C=c.C||0,H=c.H||0,O=c.O||0,N=c.N||0,X={};['Cl','Br','F','I'].forEach(e=>{if(c[e])X[e]=c[e]});
+for(const m of[1,2,4]){let hl=H*m,ok=true;const hx={},x2={};for(const e in X){const n=X[e]*m,u=Math.min(n,hl);hx[e]=u;hl-=u;if((n-u)%2)ok=false;x2[e]=(n-u)/2}
+if(!ok||hl%2||(N*m)%2)continue;const h2o=hl/2,on=2*C*m+h2o-O*m;if(on<0||on%2)continue;return{m,co2:C*m,h2o,hx,x2,n2:N*m/2,o2:on/2}}return null}
+function eqBurn(c,poly){const b=bal(c);if(!b)return'';const k=(v,f)=>v?((poly?(v===1?'n':v+'n'):(v===1?'':v))+(poly||v>1?' ':'')+f):'';const fu=poly?(b.m>1?b.m+' ':'')+'('+formula(c)+')ₙ':(b.m>1?b.m+' ':'')+formula(c);
+const pr=[k(b.co2,'CO₂'),k(b.h2o,'H₂O'),...Object.keys(b.hx).map(e=>k(b.hx[e],'H'+e)),...Object.keys(b.x2).map(e=>k(b.x2[e],e+'₂')),k(b.n2,'N₂')].filter(Boolean);return`${fu} + ${k(b.o2,'O₂')} → ${pr.join(' + ')}`}
+function rxBurn(R,g){const M0=base(R),c=count(M0),u=R.poly?Object.fromEntries(Object.entries(c).map(([e,v])=>[e,v/4])):c,b=bal(c);if(!b)return none(R,'o2','Diese Verbrennung kann ich nicht ausgleichen.','');
+const hal=Object.keys(c).filter(e=>['Cl','Br','F','I'].includes(e));
+return{kind:'burn',type:'Verbrennung (Oxidation)',col:COL.burn,M0,bal:b,eq:eqBurn(u,R.poly),tube:{k:'o2',beil:hal.length>0},name:'',
+lines:[LN('Was passiert','Alle Bindungen im Molekül brechen auf. Die Atome verbinden sich neu mit Sauerstoff: C wird zu CO₂, H wird zu H₂O'+(hal.length?', '+hal.join(' und ')+' wird zu H'+hal[0]+' (giftig und ätzend)':'')+(c.N?', N wird vereinfacht zu N₂':'')+'.'),
+LN('Warum Energie frei wird','In CO₂ und H₂O sind die Atome stärker gebunden als vorher. Der Unterschied wird als Wärme und Licht frei.'),LN('Zähl mal','Kein Atom geht verloren. Links und rechts vom Pfeil stehen gleich viele Atome jeder Sorte, deshalb die Zahlen vor den Formeln.'),
+LN('Beobachtung','CO₂ trübt Kalkwasser, Wasser beschlägt ein kaltes Glas.'+(hal.length?' Beilsteinprobe: Ein Kupferdraht mit dem Stoff färbt die Flamme grün, das zeigt Halogene an. Deshalb sollte man PVC nicht einfach verbrennen.':''))]}}
+function react(R,k,o={}){const g=R.poly?{acid:[],oh:[],nh:[],ald:[],n:0,ph:false}:groups(R),mb=R.poly?null:firstMulti(R);if(k==='o2')return rxBurn(R,g);
+if(R.poly){const T={br2:['Beim Polymerisieren sind die Doppelbindungen aufgeklappt. Im Polymer gibt es keine mehr, an die sich Brom anlagern könnte.','Das Bromwasser bleibt braun. So unterscheidet man Monomer und Polymer.'],st:['Das ist schon ein Polymer. Alle Doppelbindungen sind aufgeklappt, der Starter findet nichts mehr zum Verketten.','Nichts passiert.']};
+const t=T[k]||(['h2','hcl','h2o'].includes(k)?['Im Polymer gibt es keine Doppelbindung mehr. Die ist bei der Polymerisation aufgeklappt.','Nichts passiert.']:['Das Polymer hat keine Gruppe, die damit reagieren kann.','Nichts passiert.']);return none(R,k,t[0],t[1],{tube:k==='br2'?{k:'br2',ch:0}:k==='cuo'?{k:'cuo',ch:0}:null})}
+return k==='br2'?rxBr2(R,g,mb,o):k==='h2'?rxH2(R,g,mb):k==='hcl'?rxHCl(R,g,mb):k==='h2o'?rxH2O(R,g,mb):k==='cuo'?rxCuO(R,g):k==='st'?rxStart(R,g,mb):rxKond(R,g,k)}
+/* ---------- Szene ---------- */
+const TT={fly:[.05,.95],hit:[.95,1.45],brk:1.3,mv:[1.45,2.6],frm:2.2,out:[2.75,3.55]};
+let S=null,BASE=null,LAST=null;
+const cen=L=>[L.reduce((s,p)=>s+p[0],0)/L.length,L.reduce((s,p)=>s+p[1],0)/L.length];
+const rnd=(i,k=1)=>{const x=Math.sin(i*127.1+k*311.7)*43758.5453;return x-Math.floor(x)};
+const hsh=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))|0;return Math.abs(h)};
+function newScene(){return{atoms:{},bonds:{},t:0,dur:1,rings:[],labels:[],stubs:[],sparks:[],open:[],lastPos:{},chain:[]}}
+function bondsOf(M,fn=x=>x){return M.bd.map(b=>[fn(b.a),fn(b.b),b.o])}
+function setBonds(Sc,ini,fin,tb,tf){const key=(a,b)=>a<b?a+'|'+b:b+'|'+a;ini.forEach(([a,b,o])=>{Sc.bonds[key(a,b)]={a,b,o0:o,o1:0}});
+fin.forEach(([a,b,o])=>{const k=key(a,b);if(Sc.bonds[k])Sc.bonds[k].o1=o;else Sc.bonds[k]={a,b,o0:0,o1:o}});
+for(const k in Sc.bonds){const b=Sc.bonds[k];if(b.o1<b.o0){b.tc=typeof tb==='function'?tb(b):tb;Sc.sparks.push(b)}else if(b.o1>b.o0)b.tc=typeof tf==='function'?tf(b):tf;else b.tc=0}}
+function fitScale(bb,padW,padH){return cl(Math.min((MA.w-12)/(bb.w+padW),(MA.h-12)/(bb.h+padH)),.36,MOB?1.25:1.45)}
+function mapper(bb,s,dy=0){return p=>[MA.x+MA.w/2+(p[0]-bb.cx)*s,MA.y+MA.h/2+(p[1]-bb.cy)*s+dy]}
+function toScreen(M,f){for(const id in M.at){const a=M.at[id],q=f([a.x,a.y]);a.x=q[0];a.y=q[1]}}
+function inherit(Sc,old){if(!old||!old.chain||!old.chain.length)return;const nc=Sc.chain.filter(id=>Sc.atoms[id]),oc=old.chain.filter(id=>old.lastPos[id]);const n=Math.min(nc.length,oc.length);if(!n)return;
+const Pn=nc.slice(0,n).map(id=>Sc.atoms[id].p0);let best=null;[oc.slice(0,n),oc.slice(-n).reverse(),oc.slice(0,n).reverse(),oc.slice(-n)].forEach(Q=>{const Qp=Q.map(id=>old.lastPos[id]),f=fit(Pn,Qp,false);let e=0;Pn.forEach((p,i)=>{const r=f(p);e+=Math.hypot(r[0]-Qp[i][0],r[1]-Qp[i][1])});if(!best||e<best.e)best={f,e}});
+const used=new Set(),ids=Object.keys(Sc.atoms).sort((a,b)=>(Sc.atoms[a].el==='H')-(Sc.atoms[b].el==='H'));
+ids.forEach(id=>{const a=Sc.atoms[id],q=best.f(a.p0);let m=null,md=70;for(const o in old.lastPos){if(used.has(o)||old.els[o]!==a.el)continue;const p=old.lastPos[o],d=Math.hypot(p[0]-q[0],p[1]-q[1]);if(d<md){md=d;m=o}}if(m){used.add(m);a.prev=old.lastPos[m]}else a.pop=Math.random()*.15});
+for(const o in old.lastPos)if(!used.has(o)&&old.els[o])Sc.atoms['~'+o]={id:'~'+o,el:old.els[o],p0:old.lastPos[o],fade:[0,.3],ghost:1}}
+function idle(R,old){setMA(false);const Sc=newScene();Sc.kind='idle';const M=base(R),bb=box([M]),s=fitScale(bb,40,40),f=mapper(bb,s);toScreen(M,f);Sc.s=s;
+for(const id in M.at)Sc.atoms[id]={id,el:M.at[id].el,p0:[M.at[id].x,M.at[id].y]};setBonds(Sc,bondsOf(M),bondsOf(M),0,0);Sc.rings=M.rings;Sc.stubs=(M.stubs||[]).map(id=>({id,M}));Sc.chain=M.chain;
+inherit(Sc,old);Sc.dur=.7;Sc.M0=M;return Sc}
+function dockGroup(Sc,reg,gi,s,M0,drop){const Ml=reg.M,ids=Object.keys(Ml.at),c=cen(ids.map(id=>P(Ml.at[id]))),loc={};ids.forEach(id=>loc[id]=[(Ml.at[id].x-c[0])*s,(Ml.at[id].y-c[1])*s]);
+const adj=adjOf(M0),mc=cen(Object.keys(M0.at).map(id=>P(M0.at[id])));let tg=[];
+const nrm=(at)=>{const q=P(M0.at[at]),hv=adj[at].find(x=>M0.at[x].el!=='H'&&M0.at[x].el!=='R');let v=hv&&M0.at[at].el!=='C'?[q[0]-M0.at[hv].x,q[1]-M0.at[hv].y]:[q[0]-mc[0],q[1]-mc[1]];if(M0.at[at].el==='H'){const p=adj[at][0];v=[q[0]-M0.at[p].x,q[1]-M0.at[p].y]}const L=Math.hypot(...v);return L<1e-3?[0,-1]:[v[0]/L,v[1]/L]};
+if(reg.site&&reg.pairs.length===2){const A=P(M0.at[reg.pairs[0][1].at]),B=P(M0.at[reg.pairs[1][1].at]),d=[B[0]-A[0],B[1]-A[1]],l=Math.hypot(...d),n1=[-d[1]/l,d[0]/l],mid=[(A[0]+B[0])/2,(A[1]+B[1])/2];
+const crowd=n=>{const p=[mid[0]+n[0]*50*s,mid[1]+n[1]*50*s];let k=0;for(const id in M0.at){const a=M0.at[id];if(Math.hypot(a.x-p[0],a.y-p[1])<42*s)k++}return k-(n[1]<0?.5:0)};const n=crowd(n1)<=crowd([-n1[0],-n1[1]])?n1:[-n1[0],-n1[1]];
+tg=reg.pairs.map(([rid,sp])=>{const q=P(M0.at[sp.at]);return[rid,[q[0]+n[0]*sp.d*s,q[1]+n[1]*sp.d*s]]});reg.n=n}
+else if(reg.pairs.length===2){const sp=reg.pairs[0][1],n=nrm(sp.at);reg.n=n;tg=reg.pairs.map(([rid,p])=>{const q=P(M0.at[p.at]);return[rid,[q[0]+n[0]*p.d*s,q[1]+n[1]*p.d*s]]})}
+const dock={};if(tg.length>=2){const f=fit(tg.map(x=>loc[x[0]]),tg.map(x=>x[1]),false);ids.forEach(id=>dock[id]=f(loc[id]))}
+else{const[rid,sp]=reg.pairs[0];let q,n;if(sp.at&&M0.at[sp.at]){q=P(M0.at[sp.at]);n=nrm(sp.at)}else{const bb=box([M0]);q=[bb.cx,bb.y0];n=[0,-1]}reg.n=n;const tgt=[q[0]+n[0]*sp.d*s,q[1]+n[1]*sp.d*s],v=loc[rid],th=Math.atan2(-n[1],-n[0])-Math.atan2(v[1],v[0]),cs=Math.cos(th),sn=Math.sin(th);
+ids.length===1?dock[rid]=tgt:ids.forEach(id=>{const l=loc[id],r=[cs*l[0]-sn*l[1],sn*l[0]+cs*l[1]],rv=[cs*v[0]-sn*v[1],sn*v[0]+cs*v[1]];dock[id]=[tgt[0]+r[0]-rv[0],tgt[1]+r[1]-rv[1]]})}
+let dc=cen(ids.map(id=>dock[id]));const pad=16,bx=[Math.min(...ids.map(id=>dock[id][0])),Math.min(...ids.map(id=>dock[id][1])),Math.max(...ids.map(id=>dock[id][0])),Math.max(...ids.map(id=>dock[id][1]))];
+let sx=0,sy=0;if(bx[0]<pad)sx=pad-bx[0];if(bx[2]>W-pad)sx=W-pad-bx[2];if(bx[1]<pad+8)sy=pad+8-bx[1];if(bx[3]>H-pad)sy=H-pad-bx[3];if(sx||sy){ids.forEach(id=>{dock[id]=[dock[id][0]+sx,dock[id][1]+sy]});dc=[dc[0]+sx,dc[1]+sy]}
+const nn=reg.n||[0,-1],far=Math.max(W,H)*.75,from=drop?drop.slice():[dc[0]+nn[0]*far+(gi%2?-40:40),dc[1]+nn[1]*far],ctrl=[dc[0]+nn[0]*150,dc[1]+nn[1]*150],rot=(gi%2?-1:1)*(2.2+rnd(gi)*1.5);
+ids.forEach(id=>{Sc.atoms[id]={id,el:Ml.at[id].el,p0:dock[id],dock:dock[id],fly:{from,ctrl,to:dc,rot,loc:[dock[id][0]-dc[0],dock[id][1]-dc[1]],t0:TT.fly[0]+gi*.12,t1:TT.fly[1]+gi*.08},reag:1,jit:1.3,ph:rnd(hsh(id))*9}});return{dc,ids}}
+function sideSlot(i,n){return MOB?[SA.x+SA.w*(i+.5)/n,SA.y+SA.h*.42]:[SA.x+SA.w/2,SA.y+SA.h*(i+.5)/Math.max(n,2)]}
+function play(k,drop,o={}){if(!BASE||!BASE.ok)return;theme();const spec=react(BASE,k,o);if(!spec)return;LAST={k,o};const old=S;const Sc=newScene();Sc.spec=spec;Sc.kind=spec.kind;
+if(spec.kind==='poly')buildPoly(Sc,spec,drop,old);else if(spec.kind==='burn')buildBurn(Sc,spec,drop,old);else buildReact(Sc,spec,drop,old);
+S=Sc;hideInfo();cv.classList.add('busy')}
+function prevFrom(Sc,old,fn=x=>x){if(!old||!old.lastPos)return;for(const id in old.lastPos){const t=fn(id);if(Sc.atoms[t]&&!Sc.atoms[t].reag)Sc.atoms[t].prev=old.lastPos[id]}}
+function buildReact(Sc,spec,drop,old){setMA(spec.byp&&spec.byp.length>0);const M0=JSON.parse(JSON.stringify(spec.M0)),M1=spec.M1?JSON.parse(JSON.stringify(spec.M1)):null;
+if(M1){const ids=Object.keys(M1.at).filter(id=>M0.at[id]&&M1.at[id].el!=='H');const f=fit(ids.map(id=>P(M1.at[id])),ids.map(id=>P(M0.at[id])));for(const id in M1.at){const q=f(P(M1.at[id]));M1.at[id].x=q[0];M1.at[id].y=q[1]}}
+const bb=box(M1?[M0,M1]:[M0]),s=fitScale(bb,spec.kind==='none'?90:80,spec.kind==='none'?110:96),f=mapper(bb,s,spec.kind==='none'?12:14);toScreen(M0,f);if(M1)toScreen(M1,f);Sc.s=s;
+for(const id in M0.at)Sc.atoms[id]={id,el:M0.at[id].el,p0:P(M0.at[id]),ph:rnd(hsh(id))*9};prevFrom(Sc,old);Sc.rings=M0.rings;Sc.stubs=(M0.stubs||[]).map(id=>({id,M:M0}));
+const G=spec.regs.map((r,i)=>dockGroup(Sc,r,i,s,M0,drop));Sc.dc=G[0]&&G[0].dc;Sc.n=spec.regs[0]&&spec.regs[0].n;
+const ini=[...bondsOf(M0),...spec.regs.flatMap(r=>bondsOf(r.M))];
+if(spec.kind==='none'){const n=Sc.n||[0,-1];G.forEach(g=>g.ids.forEach(id=>{const a=Sc.atoms[id];a.fin=[a.dock[0]+n[0]*260+(a.dock[0]-g.dc[0])*.3,a.dock[1]+n[1]*260-40];a.win=[1.55,2.6];a.fade=[2.05,2.55];a.arc=30}));
+for(const id in M0.at){const a=Sc.atoms[id];a.win=[9,9]}setBonds(Sc,ini,ini,0,0);Sc.dur=2.7;Sc.infoT=1.5;Sc.labels.push({t0:1.35,t1:2.5,txt:'keine Reaktion',at:()=>[Sc.dc[0],Sc.dc[1]-26*s],col:MUT});Sc.chain=M0.chain;Sc.rest=M0;return}
+const map=spec.map||{},src=pid=>map[pid]||pid,start={};for(const pid in M1.at){const a=Sc.atoms[src(pid)];if(a)start[pid]=a.dock||a.p0}permute(M1,start);
+for(const pid in M1.at){const a=Sc.atoms[src(pid)];if(!a)continue;a.fin=P(M1.at[pid]);a.win=a.reag?[TT.mv[0]-.05,TT.mv[1]]:[TT.mv[0]+.05,TT.mv[1]];a.arc=a.reag?(rnd(hsh(pid))-.5)*26:0}
+const fin=[...bondsOf(M1,src)];const mc=cen(Object.keys(M1.at).map(id=>P(M1.at[id]))),pbx=box([M1]),rad=Math.hypot(pbx.w,pbx.h)/2;
+spec.byp.forEach((b,bi)=>{const lids=Object.keys(b.M.at),sp=lids.map(l=>{const a=Sc.atoms[b.src[l]];return a?(a.dock||a.p0):mc}),fc=cen(sp),v=[fc[0]-mc[0],fc[1]-mc[1]],vl=Math.hypot(...v)||1,form=[cl(mc[0]+v[0]/vl*(rad+26),30,W-30),cl(mc[1]+v[1]/vl*(rad*.7+26),30,H-30)],sb2=Math.max(s,.8),slot=sideSlot(bi,spec.byp.length);
+lids.forEach(l=>{const a=Sc.atoms[b.src[l]];if(!a)return;const lp=[b.M.at[l].x*sb2,b.M.at[l].y*sb2];a.fin=[form[0]+lp[0],form[1]+lp[1]];a.win=[TT.mv[0],TT.mv[1]-.15];a.side={p:[slot[0]+lp[0],slot[1]+lp[1]],t0:TT.out[0]-.1,t1:TT.out[1]};a.byp=1});
+b.M.bd.forEach(x=>fin.push([b.src[x.a],b.src[x.b],x.o]));Sc.labels.push({t0:TT.out[1]-.2,txt:b.lab,at:()=>[slot[0],slot[1]+(MOB?26:28)],col:INK,small:1})});
+for(const id in Sc.atoms){const a=Sc.atoms[id];if(!a.fin){a.fin=a.p0;a.win=[9,9]}}
+setBonds(Sc,ini,fin,b=>(spec.uv&&b.a.startsWith('g0:')&&b.b.startsWith('g0:'))?.62:TT.brk+(rnd(hsh(b.a+b.b))-.5)*.12,TT.frm);
+const pb=box([M1]);Sc.labels.push({t0:TT.out[0]+.2,txt:spec.name,at:()=>[pb.cx,Math.min(H-10,pb.y0+pb.h+18)],col:INK,pill:1});
+Sc.open=(spec.open||[]).filter(id=>Sc.atoms[src(id)]).map(src);Sc.dur=3.8;Sc.infoT=2.6;Sc.chain=M1.chain.map(src);Sc.stubs=(M1.stubs||[]).map(id=>({id:src(id),M:M1}));Sc.rings=[...M0.rings];
+spec.regs.forEach(r=>Sc.rings.push(...(r.M.rings||[])))}
+function buildPoly(Sc,spec,drop,old){setMA(false);const M1=JSON.parse(JSON.stringify(spec.M1)),bb=box([M1]),s=fitScale(bb,30,MOB?150:130),f=mapper(bb,s,8);toScreen(M1,f);Sc.s=s;const pr=spec.pr,W0=u=>.8+.62*u;
+spec.mons.forEach((m0,u)=>{const m=JSON.parse(JSON.stringify(m0)),ids=Object.keys(m.at),fc=cen(ids.map(id=>P(M1.at[id]))),c=cen(ids.map(id=>P(m.at[id]))),th=(u%2?1:-1)*.35,cs=Math.cos(th),sn=Math.sin(th);
+let dy=(u%2?1:-1)*Math.min(62,MA.h*.22);const ys=ids.map(id=>{const l=[(m.at[id].x-c[0])*s,(m.at[id].y-c[1])*s];return sn*l[0]+cs*l[1]});dy=cl(dy,MA.y+6-fc[1]-Math.min(...ys),MA.y+MA.h-6-fc[1]-Math.max(...ys));
+const ctr=[fc[0]+(u===0?14:0),fc[1]+dy],from=[u<2?-70:W+70,ctr[1]+(u%2?30:-30)],rot=(u<2?-1:1)*1.4;
+ids.forEach(id=>{const l=[(m.at[id].x-c[0])*s,(m.at[id].y-c[1])*s],r=[cs*l[0]-sn*l[1],sn*l[0]+cs*l[1]],p0=[ctr[0]+r[0],ctr[1]+r[1]];
+const a={id,el:m.at[id].el,p0,dock:p0,fin:P(M1.at[id]),win:[W0(u),W0(u)+.8],arc:(u%2?-1:1)*10,ph:rnd(hsh(id))*9};if(u!==1)a.fly={from,ctrl:[(from[0]+ctr[0])/2,(from[1]+ctr[1])/2-40],to:ctr,rot,loc:r,t0:.02+.06*u,t1:.6+.06*u};Sc.atoms[id]=a})});
+prevFrom(Sc,old,id=>'u1:'+id);
+const sid='g0:a0',p0s=P(M1.at['u0:c'+pr[0]]),dk=[Sc.atoms['u0:c'+pr[0]].p0[0]-34*s,Sc.atoms['u0:c'+pr[0]].p0[1]-30*s],from=drop||[dk[0]-60,-40];
+Sc.atoms[sid]={id:sid,el:'R',p0:dk,dock:dk,fin:P(M1.at[sid]),win:[.62,1.05],fly:{from,ctrl:[(from[0]+dk[0])/2+50,(from[1]+dk[1])/2],to:dk,rot:2.4,loc:[0,0],t0:.05,t1:.62},reag:1};
+const ini=spec.mons.flatMap(m=>bondsOf(m)),fin=bondsOf(M1);
+setBonds(Sc,ini,fin,b=>{const u=+b.a.slice(1,2);return W0(u)+.08},b=>{if(b.a===sid||b.b===sid)return .98;const u=Math.max(+b.a.slice(1,2),+b.b.slice(1,2));return W0(u)+.55});
+Sc.rad=t=>{if(t<W0(0)+.08)return t>.4?sid:null;let u=0;for(let k=0;k<4;k++)if(t>=W0(k)+.08)u=k;return'u'+u+':c'+pr[1]};
+Sc.rings=spec.mons.flatMap(m=>m.rings);Sc.stubs=[{id:M1.stubs[0],M:M1,t0:W0(3)+.8}];Sc.dur=W0(3)+1.4;Sc.infoT=W0(3)+.6;Sc.chain=M1.chain;
+const pb=box([M1]);Sc.labels.push({t0:W0(3)+.7,txt:spec.name,at:()=>[pb.cx,Math.min(H-10,pb.y0+pb.h+16)],col:INK,pill:1})}
+function buildBurn(Sc,spec,drop,old){setMA(true);const b=spec.bal,F=[JSON.parse(JSON.stringify(spec.M0))];if(b.m>1){const c2=JSON.parse(JSON.stringify(spec.M0)),bx=box([c2]),N=Mol();for(const id in c2.at)N.at['f1:'+id]={...c2.at[id],id:'f1:'+id,y:c2.at[id].y+bx.h+14};N.bd=c2.bd.map(x=>({a:'f1:'+x.a,b:'f1:'+x.b,o:x.o}));N.rings=c2.rings.map(r=>r.map(i=>'f1:'+i));N.stubs=(c2.stubs||[]).map(i=>'f1:'+i);F.push(N)}
+const bb=box(F),s=fitScale(bb,110,120),f=mapper(bb,s);F.forEach(M=>toScreen(M,f));Sc.s=s;const fb=box(F);
+F.forEach((M,mi)=>{for(const id in M.at){const a={id,el:M.at[id].el,p0:P(M.at[id]),ph:rnd(hsh(id))*9,jit:.8};if(mi===1)a.fly={from:[-80,a.p0[1]+40],ctrl:[MA.x+40,a.p0[1]+60],to:cen(Object.keys(M.at).map(i=>P(M.at[i]))),rot:-.8,loc:[0,0],t0:.05,t1:.8};Sc.atoms[id]=a}});
+F.forEach(M=>{if(M.fixed)return;for(const id in M.at){const a=Sc.atoms[id];if(a.fly)a.fly.loc=[a.p0[0]-a.fly.to[0],a.p0[1]-a.fly.to[1]]}});prevFrom(Sc,old);
+const ini=F.flatMap(M=>bondsOf(M)),fin=[];const O2=[],nO=b.o2,rx=fb.w/2+26,ry=fb.h/2+24;
+for(let i=0;i<nO;i++){const an=i/nO*TAU-Math.PI/2+.3,c=[cl(fb.cx+Math.cos(an)*rx,MA.x+20,MA.x+MA.w-20),cl(fb.cy+Math.sin(an)*ry,MA.y+16,MA.y+MA.h-10)],tg=an+Math.PI/2,d=[Math.cos(tg)*18*s,Math.sin(tg)*18*s],fr=[fb.cx+Math.cos(an)*(W*.75),fb.cy+Math.sin(an)*(H*.8)];
+['a','b'].forEach((q,j)=>{const id='o'+i+q,sg=j?1:-1,p=[c[0]+d[0]*sg,c[1]+d[1]*sg];Sc.atoms[id]={id,el:'O',p0:p,dock:p,fly:{from:fr,ctrl:[(fr[0]+c[0])/2+Math.sin(an)*60,(fr[1]+c[1])/2-Math.cos(an)*60],to:c,rot:(i%2?1:-1)*2,loc:[d[0]*sg,d[1]*sg],t0:.05+rnd(i)*.25,t1:.8+rnd(i,2)*.25},reag:1,ph:rnd(i)*9,jit:1.1};O2.push(id)});ini.push(['o'+i+'a','o'+i+'b',2])}
+const all=Object.keys(Sc.atoms),el=e=>all.filter(id=>Sc.atoms[id].el===e&&!id.startsWith('o')),pool=new Set([...el('O'),...O2]),sp=id=>Sc.atoms[id].dock||Sc.atoms[id].p0,take=(p,n)=>{const r=[];for(let k=0;k<n;k++){let m=null,md=1e9;pool.forEach(id=>{const q=sp(id),d=Math.hypot(q[0]-p[0],q[1]-p[1]);if(d<md){md=d;m=id}});if(m){pool.delete(m);r.push(m)}}return r};
+const prods=[],Hs=new Set(el('H')),takeH=p=>{let m=null,md=1e9;Hs.forEach(id=>{const q=sp(id),d=Math.hypot(q[0]-p[0],q[1]-p[1]);if(d<md){md=d;m=id}});Hs.delete(m);return m};
+el('C').sort((x,y)=>sp(x)[0]-sp(y)[0]).forEach(c=>{const o=take(sp(c),2);prods.push({...BYP.co2({a0:o[0],a1:c,a2:o[1]}),an:sp(c)})});
+['Cl','Br','F','I'].forEach(e=>{const X=el(e);let hx=b.hx[e]||0;X.forEach(x=>{if(hx>0&&Hs.size){hx--;prods.push({...BYP.hx(e,{a0:takeH(sp(x)),a1:x}),an:sp(x)})}else prods.push({single:x})})});
+const lx=prods.filter(p=>p.single).map(p=>p.single);for(let i=0;i+1<lx.length;i+=2)prods.push({...BYP.x2(Sc.atoms[lx[i]].el,{a0:lx[i],a1:lx[i+1]}),an:sp(lx[i])});
+const Ns=el('N');for(let i=0;i+1<Ns.length;i+=2)prods.push({...BYP.n2({a0:Ns[i],a1:Ns[i+1]}),an:sp(Ns[i])});
+while(Hs.size>=2){const h1=[...Hs].sort((x,y)=>sp(x)[0]-sp(y)[0])[0];Hs.delete(h1);const h2=takeH(sp(h1)),o=take(sp(h1),1)[0];prods.push({...BYP.h2o({a0:o,a1:h1,a2:h2}),an:sp(h1)})}
+const PR=prods.filter(p=>!p.single),n=PR.length,cols=Math.max(1,Math.ceil(Math.sqrt(n*(MA.w/MA.h)/1.7))),rows=Math.ceil(n/cols),cw=MA.w/cols,chh=MA.h/rows,sp2=Math.min(1,cw/96,chh/52,Math.max(s,.55)),cells=[];
+for(let r=0;r<rows;r++)for(let c=0;c<cols;c++)cells.push([MA.x+cw*(c+.5)+(r%2?cw*.12:0),MA.y+chh*(r+.5)]);const used=new Set();
+PR.sort((x,y)=>x.an[0]-y.an[0]).forEach((p,pi)=>{let best=-1,bd=1e9;cells.forEach((c,i)=>{if(used.has(i))return;const d=Math.hypot(c[0]-p.an[0],(c[1]-p.an[1])*1.4);if(d<bd){bd=d;best=i}});used.add(best);const c=cells[best],j=rnd(pi,3)*.6-.3;
+Object.keys(p.M.at).forEach(l=>{const id=p.src[l];if(!id||!Sc.atoms[id])return;const a=Sc.atoms[id],lp=[p.M.at[l].x*sp2,p.M.at[l].y*sp2],r=[Math.cos(j)*lp[0]-Math.sin(j)*lp[1],Math.sin(j)*lp[0]+Math.cos(j)*lp[1]];a.fin=[c[0]+r[0],c[1]+r[1]];const t0=1.4+rnd(hsh(id))*.2;a.win=[t0,t0+1.05];a.arc=(rnd(hsh(id),5)-.5)*40});
+p.M.bd.forEach(x=>fin.push([p.src[x.a],p.src[x.b],x.o]))});
+for(const id in Sc.atoms){const a=Sc.atoms[id];if(!a.fin){a.fin=a.p0;a.win=[1.4,2.4];a.fade=[1.6,2.2]}}
+setBonds(Sc,ini,fin,x=>1.05+rnd(hsh(x.a+x.b))*.35,x=>2.15+rnd(hsh(x.a+x.b),2)*.3);Sc.rings=F.flatMap(M=>M.rings);Sc.ringFade=[1.05,1.4];Sc.stubs=F.flatMap(M=>(M.stubs||[]).map(id=>({id,M,t1:1.2})));
+const tal={};PR.forEach(p=>tal[p.lab]=(tal[p.lab]||0)+1);const ORD=['CO₂','H₂O'];const tl=Object.entries(tal).sort((x,y)=>(ORD.indexOf(x[0])+1||9)-(ORD.indexOf(y[0])+1||9));tl.forEach(([lab,k],i)=>Sc.labels.push({t0:2.75+i*.12,txt:k+' '+lab,at:()=>MOB?[SA.x+SA.w*(i+.5)/tl.length,SA.y+SA.h*.45]:[SA.x+SA.w/2,SA.y+20+i*30],col:INK,pill:1}));
+Sc.labels.push({t0:2.9,txt:'+ Energie',at:()=>MOB?[SA.x+SA.w/2,SA.y+SA.h*.82]:[SA.x+SA.w/2,SA.y+20+tl.length*30+6],col:hx('#D8402E'),small:1});Sc.flame=1;Sc.fb=fb;Sc.dur=3.6;Sc.infoT=2.7;Sc.chain=[]}
+/* ---------- Zeichnen ---------- */
+function apos(a,t){const f=a.fly;if(f&&t<f.t1){const u=eo(lin(t,f.t0,f.t1)),b=(1-u)*(1-u),c=2*u*(1-u),d=u*u,cx=b*f.from[0]+c*f.ctrl[0]+d*f.to[0],cy=b*f.from[1]+c*f.ctrl[1]+d*f.to[1],r=f.rot*(1-u),cs=Math.cos(r),sn=Math.sin(r);return[cx+cs*f.loc[0]-sn*f.loc[1],cy+sn*f.loc[0]+cs*f.loc[1]]}
+let p=a.dock||a.p0;if(a.prev&&t<.6){const u=seg(t,0,.55);p=[lerp(a.prev[0],p[0],u),lerp(a.prev[1],p[1],u)]}
+if(a.jit&&a.win&&t>TT.hit[0]-.1&&t<a.win[0]+.15){const k=Math.sin(lin(t,TT.hit[0]-.1,a.win[0]+.15)*Math.PI)*a.jit;p=[p[0]+Math.sin(clk*41+a.ph)*k,p[1]+Math.cos(clk*37+a.ph)*k]}
+if(a.fin&&a.win){const u=seg(t,a.win[0],a.win[1]);if(u>0){const dx=a.fin[0]-p[0],dy=a.fin[1]-p[1],L=Math.hypot(dx,dy)||1,k=Math.sin(u*Math.PI)*(a.arc||0);p=[lerp(p[0],a.fin[0],u)-dy/L*k,lerp(p[1],a.fin[1],u)+dx/L*k]}}
+if(a.side){const u=seg(t,a.side.t0,a.side.t1);if(u>0){const c=[(p[0]+a.side.p[0])/2,Math.min(H-8,Math.max(p[1],a.side.p[1])+50)],b=(1-u)*(1-u),m=2*u*(1-u),d=u*u;p=[b*p[0]+m*c[0]+d*a.side.p[0],b*p[1]+m*c[1]+d*a.side.p[1]]}}return p}
+function aalpha(a,t){let v=1;if(a.fade)v*=1-lin(t,a.fade[0],a.fade[1]);if(a.fly&&t<a.fly.t0+.15)v*=lin(t,a.fly.t0-.05,a.fly.t0+.15);return v}
+function ball(x,y,e,r,al){if(al<=.01)return;const b=EC[e]||EC.C;ctx.globalAlpha=al;const g=ctx.createRadialGradient(x-r*.38,y-r*.42,r*.08,x,y,r);g.addColorStop(0,rgb(mix(b,[255,255,255],.6)));g.addColorStop(.5,rgb(b));g.addColorStop(1,rgb(mix(b,[0,0,0],.35)));
+ctx.beginPath();ctx.arc(x,y,r,0,TAU);ctx.fillStyle=g;ctx.fill();ctx.lineWidth=.8;ctx.strokeStyle=DK?'rgba(255,255,255,.22)':'rgba(0,0,0,.22)';ctx.stroke();
+if(r>6.5){ctx.font=`650 ${Math.round(r*(e.length>1?.78:.9))}px Archivo,sans-serif`;ctx.fillStyle=e==='H'?'#3a3936':'#fff';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(e==='R'?'R':e,x,y+.5)}ctx.globalAlpha=1}
+const OFF={1:[0],2:[-3.3,3.3],3:[-4.8,0,4.8]};
+function stick(p,q,off,al,g,w){if(al<=.01||g<=.01)return;const dx=q[0]-p[0],dy=q[1]-p[1],L=Math.hypot(dx,dy)||1,nx=-dy/L*off,ny=dx/L*off,a=[p[0]+nx,p[1]+ny],b=[q[0]+nx,q[1]+ny],m=[(a[0]+b[0])/2,(a[1]+b[1])/2];
+const segs=g>=.999?[[a,b]]:[[a,[lerp(a[0],m[0],g),lerp(a[1],m[1],g)]],[b,[lerp(b[0],m[0],g),lerp(b[1],m[1],g)]]];ctx.globalAlpha=al;ctx.lineCap='round';
+segs.forEach(([u,v])=>{ctx.beginPath();ctx.moveTo(...u);ctx.lineTo(...v);ctx.strokeStyle=DK?'#7d7f86':'#8e8b83';ctx.lineWidth=w;ctx.stroke();ctx.strokeStyle=DK?'#b9bbc2':'#d9d6cd';ctx.lineWidth=w*.36;ctx.stroke()});ctx.globalAlpha=1}
+function drawBond(b,t,POS,AL,s){const p=POS[b.a],q=POS[b.b];if(!p||!q)return;const al=Math.min(AL[b.a],AL[b.b]);if(al<=.01)return;
+const lo=Math.min(b.o0,b.o1),hi=Math.max(b.o0,b.o1),brk=b.o1<b.o0,u=b.tc?(brk?seg(t,b.tc-.06,b.tc+.28):seg(t,b.tc,b.tc+.42)):1,w=(hi>1?3.6:5.2)*Math.max(.7,s);
+const oA=OFF[b.o0]||[],oB=OFF[b.o1]||[];
+for(let i=0;i<hi;i++){if(i<lo){const o0=oA[i]!==undefined?oA[i]:0,o1=oB[i]!==undefined?oB[i]:0;stick(p,q,lerp(o0,o1,u)*Math.max(.8,s),al,1,lo>1||hi>1?w:5.2*Math.max(.7,s))}
+else{const o=(brk?oA[i]:oB[i])||0;if(lo===0)stick(p,q,o*Math.max(.8,s),al*(brk?1-u:1),brk?1-u*.6:u,w);else stick(p,q,o*Math.max(.8,s),al*(brk?1-u:u),1,w)}}}
+function glow(x,y,r,c,a){if(a<=.01)return;const g=ctx.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,rgb(c,a));g.addColorStop(1,rgb(c,0));ctx.fillStyle=g;ctx.fillRect(x-r,y-r,2*r,2*r)}
+function pill(txt,x,y,col,small){ctx.font=`${small?650:700} ${small?12.5:15}px Archivo,sans-serif`;const w=ctx.measureText(txt).width+(small?14:22),h=small?22:28;ctx.fillStyle=rgb(CARD,.94);ctx.beginPath();ctx.roundRect?ctx.roundRect(x-w/2,y-h/2,w,h,h/2):ctx.rect(x-w/2,y-h/2,w,h);ctx.fill();ctx.strokeStyle=rgb(MUT,.35);ctx.lineWidth=1;ctx.stroke();ctx.fillStyle=rgb(col);ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(txt,x,y+.5)}
+function flame(x,y,h,w,a,t){if(a<=.01)return;ctx.save();ctx.globalAlpha=a;const g=ctx.createLinearGradient(0,y,0,y-h);g.addColorStop(0,'rgba(255,190,60,.85)');g.addColorStop(.5,'rgba(255,120,30,.65)');g.addColorStop(1,'rgba(230,60,20,0)');ctx.fillStyle=g;ctx.beginPath();ctx.moveTo(x-w,y);ctx.quadraticCurveTo(x-w*.8,y-h*.5,x+Math.sin(t)*w*.4,y-h);ctx.quadraticCurveTo(x+w*.8,y-h*.5,x+w,y);ctx.closePath();ctx.fill();ctx.restore()}
+function tube(t){const sp=S&&S.spec&&S.spec.tube;if(!sp)return;const x=TBX.x,y=TBX.y,tw=MOB?16:20,th=MOB?48:62,al=S.kind==='idle'?0:lin(t,0,.4);if(al<=0)return;ctx.save();ctx.globalAlpha=al;
+ctx.font='600 10px Archivo,sans-serif';ctx.fillStyle=rgb(MUT);ctx.textAlign='center';ctx.textBaseline='alphabetic';
+if(sp.k==='o2'){const fx=x,fy=y+th;ctx.fillStyle=DK?'#5a5c60':'#7d7f84';ctx.fillRect(fx-5,fy-14,10,16);const a2=lin(t,.4,.9);const gc=sp.beil&&t>1.2?mix([255,170,50],[90,220,110],lin(t,1.2,2)):[255,170,50];
+for(let k=0;k<3;k++)flame(fx+(k-1)*3,fy-14,(th-22)*(.75+.25*Math.sin(clk*9+k*2)),6-k,a2*.9,clk*7+k);if(sp.beil&&t>1.2){glow(fx,fy-30,26,[90,220,110],.35*lin(t,1.2,2))}else glow(fx,fy-30,24,gc,.25*a2);ctx.fillStyle=rgb(MUT);ctx.fillText(sp.beil&&t>1.3?'grün!':'Flamme',fx,y-2);ctx.restore();return}
+const ch=sp.ch?seg(t,1.45,sp.slow?3.4:2.7):0;let lc,top;if(sp.k==='br2'){lc=mix([176,92,34],DK?[64,66,72]:[232,228,214],ch);top=y+th*.35}else{lc=mix([34,32,30],[196,100,52],ch);top=y+th*.68}
+ctx.fillText('im Glas',x,y-2);ctx.save();ctx.beginPath();ctx.moveTo(x-tw/2,y+4);ctx.lineTo(x-tw/2,y+th-tw/2);ctx.arc(x,y+th-tw/2,tw/2,Math.PI,0,true);ctx.lineTo(x+tw/2,y+4);ctx.closePath();ctx.clip();
+ctx.fillStyle=rgb(lc,sp.k==='br2'?.9:1);ctx.fillRect(x-tw,top,tw*2,th);if(sp.k==='cuo'){for(let k=0;k<9;k++){ctx.fillStyle=rgb(mix(lc,[255,255,255],.15*(k%3)));ctx.fillRect(x-tw/2+2+(k*5)%(tw-4),top+2+(k%3)*3,2,2)}}ctx.restore();
+ctx.strokeStyle=DK?'rgba(255,255,255,.45)':'rgba(0,0,0,.35)';ctx.lineWidth=1.3;ctx.beginPath();ctx.moveTo(x-tw/2,y+4);ctx.lineTo(x-tw/2,y+th-tw/2);ctx.arc(x,y+th-tw/2,tw/2,Math.PI,0,true);ctx.lineTo(x+tw/2,y+4);ctx.stroke();
+ctx.fillStyle='rgba(255,255,255,.35)';ctx.fillRect(x-tw/2+3,y+8,2,th-tw);ctx.restore()}
+function draw(){theme();ctx.clearRect(0,0,W,H);ctx.font='600 11px Archivo,sans-serif';ctx.fillStyle=rgb(MUT,.8);ctx.textAlign='left';ctx.textBaseline='alphabetic';ctx.fillText('Teilchenebene',12,18);
+if(!S){ctx.textAlign='center';ctx.font='600 15px Archivo,sans-serif';ctx.fillStyle=rgb(MUT);ctx.fillText(BASE&&BASE.special?'Für diesen Stoff gibt es hier keine Reaktionen.':'Bau oben erst einen Stoff.',W/2,H/2);return}
+const t=S.t,POS={},AL={},s=S.s||1,bob=Math.sin(clk*1.3)*1.2;
+for(const id in S.atoms){const a=S.atoms[id];let p=apos(a,t);p=[p[0],p[1]+(a.byp&&t>TT.out[1]?Math.sin(clk*1.7+a.ph)*1.2:bob)];POS[id]=p;let al=aalpha(a,t);if(a.pop!==undefined)al*=lin(t,a.pop,a.pop+.3);AL[id]=al}
+if(S.flame){const fb=S.fb,a=lin(S.t,.5,1)*(1-lin(S.t,2.3,3.1));glow(fb.cx,fb.cy,Math.max(fb.w,fb.h)*.8,[255,140,40],.28*a);for(let k=0;k<9;k++){const x=fb.x0+fb.w*(k+.5)/9;flame(x,fb.y0+fb.h+18,(26+12*Math.sin(clk*7+k*1.9))*(.6+.4*rnd(k)),10,a*.75,clk*6+k)}}
+if(S.spec&&S.spec.uv&&t<1.5){const a=lin(t,.1,.35)*(1-lin(t,1.1,1.5)),d=S.dc;ctx.save();ctx.globalAlpha=a*.5;for(let k=0;k<4;k++){const g=ctx.createLinearGradient(MA.x,0,d[0],d[1]);g.addColorStop(0,'rgba(150,90,255,.0)');g.addColorStop(1,'rgba(150,90,255,.55)');ctx.strokeStyle=g;ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(MA.x+10+k*14,2);ctx.lineTo(d[0]+(k-1.5)*10+Math.sin(clk*20+k)*2,d[1]);ctx.stroke()}ctx.restore();if(a>.2){ctx.font='700 11px Archivo,sans-serif';ctx.fillStyle=`rgba(140,90,230,${a})`;ctx.textAlign='left';ctx.fillText('UV-Licht',MA.x+12,34)}}
+if(S.dc&&S.kind!=='idle'){const a=Math.sin(lin(t,TT.hit[0]-.1,TT.hit[1]+.1)*Math.PI);glow(S.dc[0],S.dc[1],40*s+10,S.kind==='none'?[150,150,150]:[255,200,90],.45*a)}
+S.stubs.forEach(st=>{const p=POS[st.id];if(!p)return;const a=(st.t0?lin(t,st.t0,st.t0+.4):1)*(st.t1?1-lin(t,st.t1-.3,st.t1):1)*(AL[st.id]||0);if(a<=.01)return;const nb=st.M.bd.filter(b=>b.a===st.id||b.b===st.id).map(b=>b.a===st.id?b.b:b.a).find(x=>st.M.chain.includes(x));const q=nb&&POS[nb]?POS[nb]:[p[0]-1,p[1]];
+const dx=p[0]-q[0],dy=p[1]-q[1],L=Math.hypot(dx,dy)||1,ux=dx/L,uy=dy/L;ctx.save();ctx.globalAlpha=a;ctx.setLineDash([4,4]);ctx.strokeStyle=rgb(MUT);ctx.lineWidth=2.4;ctx.beginPath();ctx.moveTo(p[0]+ux*10,p[1]+uy*10);ctx.lineTo(p[0]+ux*34*s,p[1]+uy*34*s);ctx.stroke();ctx.restore()});
+for(const k in S.bonds)drawBond(S.bonds[k],t,POS,AL,s);
+(S.rings||[]).forEach(r=>{const ps=r.map(id=>POS[id]).filter(Boolean);if(ps.length<6)return;const c=cen(ps),rad=Math.hypot(ps[0][0]-c[0],ps[0][1]-c[1])*.55,a=Math.min(...r.map(id=>AL[id]))*(S.ringFade?1-lin(t,...S.ringFade):1);if(a<=.01||rad>40)return;ctx.globalAlpha=a;ctx.beginPath();ctx.arc(c[0],c[1],rad,0,TAU);ctx.strokeStyle=DK?'#a5a7ae':'#9b988f';ctx.lineWidth=2.2*Math.max(.7,s);ctx.stroke();ctx.globalAlpha=1});
+S.sparks.forEach(b=>{if(!b.tc||S.kind==='idle')return;const u=lin(t,b.tc,b.tc+.32);if(u<=0||u>=1)return;const p=POS[b.a],q=POS[b.b];if(!p||!q)return;const m=[(p[0]+q[0])/2,(p[1]+q[1])/2];glow(m[0],m[1],14,[255,220,120],.7*(1-u));ctx.strokeStyle=`rgba(255,200,90,${1-u})`;ctx.lineWidth=1.4;for(let k=0;k<5;k++){const an=k*1.257+hsh(b.a)%7,r0=3+u*6,r1=6+u*12;ctx.beginPath();ctx.moveTo(m[0]+Math.cos(an)*r0,m[1]+Math.sin(an)*r0);ctx.lineTo(m[0]+Math.cos(an)*r1,m[1]+Math.sin(an)*r1);ctx.stroke()}});
+(S.open||[]).forEach((id,i)=>{const p=POS[id];if(!p||t<TT.out[0])return;const u=((clk*.8+i*.5)%1),a=lin(t,TT.out[0],TT.out[0]+.4);ctx.strokeStyle=`rgba(20,149,122,${(1-u)*.8*a})`;ctx.lineWidth=2;ctx.beginPath();ctx.arc(p[0],p[1],10+u*16,0,TAU);ctx.stroke()});
+const ids=Object.keys(S.atoms).sort((x,y)=>(S.atoms[y].el==='H')-(S.atoms[x].el==='H')||(S.atoms[x].reag?1:0)-(S.atoms[y].reag?1:0));
+ids.forEach(id=>{const a=S.atoms[id],p=POS[id];let r=(ER[a.el]||10)*Math.max(.55,s);if(a.pop!==undefined)r*=.4+.6*eo(lin(t,a.pop,a.pop+.35))+Math.sin(lin(t,a.pop,a.pop+.35)*Math.PI)*.12;ball(p[0],p[1],a.el,r,AL[id])});
+if(S.rad){const id=S.rad(t);if(id&&POS[id]){const p=POS[id],r=(ER.C+5)*Math.max(.6,s);const q=[p[0]+r*.7,p[1]-r*.9];glow(q[0],q[1],14,[255,210,60],.8);ctx.beginPath();ctx.arc(q[0],q[1],3.2,0,TAU);ctx.fillStyle='#F2B91E';ctx.fill()}}
+S.labels.forEach(l=>{const a=lin(t,l.t0,l.t0+.35)*(l.t1?1-lin(t,l.t1-.3,l.t1):1);if(a<=.01||!l.txt)return;const p=l.at();ctx.globalAlpha=a;if(l.pill)pill(l.txt,p[0],p[1],l.col);else{ctx.font=`${l.small?650:700} ${l.small?13:14}px Archivo,sans-serif`;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle=rgb(l.col);ctx.fillText(l.txt,p[0],p[1])}ctx.globalAlpha=1});
+tube(t);if(S.kind==='idle'&&!DRAG){ctx.font='600 13px Archivo,sans-serif';ctx.textAlign='center';ctx.fillStyle=rgb(MUT,.85);ctx.fillText(MOB?'Tipp einen Stoff an oder zieh ihn hierher':'Zieh einen Stoff hierher oder tipp ihn an',W/2,H-14)}
+S.lastPos={};S.els={};for(const id in POS)if(AL[id]>.5&&!S.atoms[id].ghost&&!S.atoms[id].byp){S.lastPos[id]=[POS[id][0],POS[id][1]-bob];S.els[id]=S.atoms[id].el}}
+/* ---------- Stoffklassen ---------- */
+const SK=[['Alkane','nur C–C','CₙH₂ₙ₊₂','#7E868E',['Methan','Propan'],'Reaktionsträge. Brennen gut, Brom nur mit UV-Licht.'],
+['Alkene','C=C','CₙH₂ₙ','#E4572E',['Ethen','Propen'],'Entfärben Bromwasser, lassen sich polymerisieren.'],
+['Alkine','C≡C','CₙH₂ₙ₋₂','#D8402E',['Ethin'],'Addition, sogar zweimal hintereinander.'],
+['Halogen­verbindungen','–Cl, –Br','R–X','#3E8E2E',['Chlorethan','Chlorethen'],'Chlorethen ist das Monomer von PVC. Beim Verbrennen entsteht HCl.'],
+['Alkohole','–OH','R–OH','#E24B4A',['Ethanol','Propan-2-ol'],'Mit Kupferoxid zu Aldehyd oder Keton, mit Säure zum Ester.'],
+['Aldehyde','–CHO','R–CHO','#B5651D',['Ethanal'],'Lassen sich weiter zur Carbonsäure oxidieren.'],
+['Ketone','–CO–','R–CO–R','#B5651D',['Propanon'],'Nicht weiter oxidierbar.'],
+['Carbonsäuren','–COOH','R–COOH','#14957A',['Ethansäure','Hexandisäure'],'Mit Alkohol zum Ester, mit Amin zum Amid.'],
+['Amine','–NH₂','R–NH₂','#2F6FD6',['Aminomethan','1,6-Diaminohexan'],'Mit Carbonsäure zum Amid. Zwei NH₂-Gruppen: Baustein für Nylon.'],
+['Diole','2× –OH','HO–R–OH','#E24B4A',['Ethan-1,2-diol'],'Zwei OH-Gruppen: Baustein für Polyester.'],
+['Ester','–COO–','R–COO–R','#0F7A63',null,'Entstehen aus Carbonsäure und Alkohol. Wasser wird abgespalten.',['Ethansäure','alk','Ethansäure + Ethanol zeigen']],
+['Polymere','[ ]ₙ','–[ M ]ₙ–','#C9302C',['Polyethen','Polychlorethen'],'Keine C=C mehr. Bromwasser bleibt braun.']];
+function cls(R){if(!R||!R.ok)return null;if(R.poly)return'Polymere';const g=groups(R),bo=Object.values(R.G.bo);if(R.top==='saeure')return'Carbonsäuren';if(R.top==='al')return'Aldehyde';if(R.top==='on')return'Ketone';
+if(R.top==='ol')return g.oh.length>=2?'Diole':'Alkohole';if(g.nh.length)return'Amine';if(g.hal)return'Halogen­verbindungen';if(bo.includes(3))return'Alkine';if(bo.includes(2))return'Alkene';return'Alkane'}
+const skg=$id('skg');
+function fml(n,c){const R=eng(n);if(!R||!R.ok)return n;return halfRes(R).map(([t,r])=>r&&r!=='stem'?`<i style="color:${c}">${t}</i>`:t).join('')}
+skg.innerHTML=SK.map(([n,tag,gen,c,ex,note,demo])=>`<div class="sk" data-c="${n}" style="--bc:${c}"><div class="skh"><b>${n}</b><span>${tag}</span></div><div class="skf">${gen}</div>${(ex||[]).map(e=>`<button class="ske" data-n="${e}"><small>${e}</small><span>${fml(e,c)}</span></button>`).join('')}${demo?`<button class="ske demo" data-n="${demo[0]}" data-d="${demo[1]}"><small>zum Ausprobieren</small><span>${demo[2]}</span></button>`:''}<p>${note}</p></div>`).join('');
+skg.addEventListener('click',e=>{const b=e.target.closest('.ske');if(!b)return;const n=b.dataset.n;L=[];drawLine();nin.value=n;runName(n);
+if(b.dataset.d){cv.scrollIntoView({block:'center',behavior:RM?'auto':'smooth'});setTimeout(()=>play(b.dataset.d,null),650)}else $id('nm').scrollIntoView({block:'center',behavior:RM?'auto':'smooth'})});
+const skMark=R=>{const c=cls(R);skg.querySelectorAll('.sk').forEach(el=>el.classList.toggle('on',el.dataset.c===c))};
+/* ---------- Bedienung ---------- */
+const chips=$id('rxc'),info=$id('rxi'),rre=$id('rxre');let DRAG=null;
+chips.innerHTML=RK.map(r=>`<button class="rxk" data-k="${r.k}" style="--bc:${r.c}"><b>${r.t}</b><small>${r.s}</small></button>`).join('');
+function chipLabels(R){const g=R&&R.ok&&!R.poly?groups(R):null;['alk','sre','amn'].forEach(k=>{const b=chips.querySelector(`[data-k="${k}"] b`);b.textContent=partner(k,g)});chips.classList.toggle('off',!(R&&R.ok))}
+function hideInfo(){info.classList.remove('show');rre.classList.remove('show')}
+function showInfo(sp){const btn=[];if(sp.next)btn.push(`<button data-a="next">Mit ${sp.next} weitermachen</button>`);if(sp.uvBtn)btn.push(`<button data-a="uv">Mit UV-Licht versuchen</button>`);
+info.innerHTML=`<div class="rxtop"><span class="rxb" style="--bc:${sp.col}">${sp.type}</span></div>${sp.eq?`<div class="rxeq">${sp.eq}</div>`:''}${sp.name?`<div class="rxnm">${sp.name}${sp.sub?`<small>${sp.sub}</small>`:''}</div>`:''}<div class="rxl">${sp.lines.map(([k,v])=>`<p><span>${k}</span>${v}</p>`).join('')}</div>${btn.length?`<div class="rxbt">${btn.join('')}</div>`:''}`;
+requestAnimationFrame(()=>info.classList.add('show'));rre.classList.add('show')}
+info.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.a==='uv')play('br2',null,{uv:true});if(b.dataset.a==='next'&&S&&S.spec){const n=S.spec.next;L=[];drawLine();nin.value=n;runName(n)}});
+rre.onclick=()=>{if(LAST)play(LAST.k,null,LAST.o)};
+function idleInfo(R){if(!R||!R.ok){info.innerHTML=`<p class="rxh0">${R&&R.special?'Für diesen Stoff gibt es hier keine Reaktionen. Probier zum Beispiel Ethen, Ethanol oder Ethansäure.':'Sobald oben ein gültiger Stoff steht, kannst du ihn hier reagieren lassen.'}</p>`}else info.innerHTML=`<p class="rxh0">Gib einen Stoff dazu. Nicht jeder reagiert mit ${R.name.text}, auch das verrät etwas über den Bau des Moleküls.</p>`;info.classList.add('show');rre.classList.remove('show')}
+rxSet=R=>{const old=S;BASE=R&&R.ok?R:null;chipLabels(R);skMark(R);LAST=null;cv.classList.remove('busy');if(!BASE){S=null;idleInfo(R);return}theme();S=idle(BASE,old);idleInfo(R)};
+const cvPt=(x,y)=>{const r=cv.getBoundingClientRect();return x>=r.left&&x<=r.right&&y>=r.top&&y<=r.bottom?[(x-r.left)/r.width*W,(y-r.top)/r.height*H]:null};
+chips.addEventListener('pointerdown',e=>{const b=e.target.closest('.rxk');if(!b||!BASE)return;e.preventDefault();DRAG={b,k:b.dataset.k,x:e.clientX,y:e.clientY,g:null,id:e.pointerId}});
+window.addEventListener('pointermove',e=>{if(!DRAG||e.pointerId!==DRAG.id)return;if(!DRAG.g&&Math.hypot(e.clientX-DRAG.x,e.clientY-DRAG.y)>6){const g=DRAG.b.cloneNode(true);g.classList.add('rxghost');document.body.appendChild(g);DRAG.g=g;DRAG.b.classList.add('ph')}
+if(DRAG.g){e.preventDefault();DRAG.g.style.transform=`translate(${e.clientX-DRAG.g.offsetWidth/2}px,${e.clientY-DRAG.g.offsetHeight/2}px) rotate(-4deg)`;cv.classList.toggle('over',!!cvPt(e.clientX,e.clientY))}},{passive:false});
+const endDrag=(e,ok)=>{if(!DRAG||e.pointerId!==DRAG.id)return;const d=DRAG;DRAG=null;cv.classList.remove('over');d.b.classList.remove('ph');if(!d.g){if(ok)play(d.k,null);return}const p=ok?cvPt(e.clientX,e.clientY):null;
+if(p){d.g.remove();play(d.k,p)}else{const r=d.b.getBoundingClientRect();d.g.animate([{transform:d.g.style.transform},{transform:`translate(${r.left}px,${r.top}px)`}],{duration:260,easing:'cubic-bezier(.2,.8,.2,1)'}).onfinish=()=>d.g.remove()}};
+window.addEventListener('pointerup',e=>endDrag(e,true));window.addEventListener('pointercancel',e=>endDrag(e,false));
+chips.addEventListener('keydown',e=>{const b=e.target.closest('.rxk');if(b&&(e.key==='Enter'||e.key===' ')){e.preventDefault();play(b.dataset.k,null)}});
+function loop(ts){if(!VIS){requestAnimationFrame(loop);return}const dt=Math.min(.05,((ts-last)||16)/1000);last=ts;clk+=dt;if(S){S.t+=dt;if(S.spec&&!S.shown&&S.t>=S.infoT){S.shown=1;showInfo(S.spec)}}draw();requestAnimationFrame(loop)}
+theme();requestAnimationFrame(loop);
+})();
+
+{const _rn=runName;runName=function(a,b){_rn(a,b);rxSet(CUR)}}
 showTask();L=['p16','di','amino','hex','an'];render();
 
 })();</script>
